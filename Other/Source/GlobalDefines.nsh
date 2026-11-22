@@ -11,15 +11,23 @@
 ; 	It's also created as well as deleted for each new creation process.
 ; 
 
-!define PORTABLEAPPNAME	`O&O DiskInfo Portable`
-!define FULLNAME		`O&O DiskInfo`
-!define APPNAME			`O&ODiskInfoPortable`
-!define PACKAGE_VERSION	`1.1.1340.217`
-!define APP				`O&ODiskInfo`
+!define PORTABLEAPPNAME	`BitLord Portable`
+!define FULLNAME		`BitLord`
+!define APPNAME			`BitLordPortable`
+!define PACKAGE_VERSION	`2.4.6.366`
+!define APP				`BitLord`
 !define APPDIR			`$EXEDIR\App\${APP}`
 !define DEVELOPER		`daemon.devin`
 !define CertSigning
-!define CertExtension	`cer`
-!define CertTimestamp	`Comodo`
-!define PUBLISHER		`O&O Software GmbH & daemon.devin`
-!define OUTFILE			`O&ODiskInfoPortable.exe`
+!define CertExtension	`pfx`
+!define CertTimestamp	`Sectigo`
+!define PUBLISHER		`daemon.devin & House of Life`
+!define OUTFILE			`BitLordPortable.exe`
+!define REPLACE
+!define TrimString
+!define UAC
+!define SEGMENTS_REGISTRY
+!define EXEC_AS_USER
+!define SEGMENTS_RUNTIME
+!define SEGMENTS_FIREWALL
+!define SEGMENTS_MISSINGAPP

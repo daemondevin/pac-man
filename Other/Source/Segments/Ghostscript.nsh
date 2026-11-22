@@ -11,7 +11,7 @@
 ;   This file allows support for using Ghostscript.
 ; 
 
-!ifdef GHOSTSCRIPT
+!ifdef SEGMENTS_GHOSTSCRIPT
 Function _Ghostscript_ValidateInstall
 	${If} ${BitDepth} 64
 		${If} ${FileExists} $GSDirectory\bin\gswin64c.exe

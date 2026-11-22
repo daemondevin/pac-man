@@ -56,7 +56,9 @@ ${SegmentInit}
 	${IfNot} ${Errors}
 		!insertmacro _InstanceManagement_QuitIfRunning
 	${EndIf}
-	${InsertMacroIfExists} CloseEXE
+    !ifmacrodef CloseEXE
+		!insertmacro CloseEXE
+	!endif
 	${If} $WaitForProgram == ""
 		ClearErrors
 		${ReadLauncherConfig} $WaitForProgram Launch WaitForProgram
@@ -66,7 +68,9 @@ ${SegmentInit}
 			${InvalidValueError} [Launch]:WaitForProgram $WaitForProgram
 		${EndIf}
 	${EndIf}
-	${InsertMacroIfExists} EXE
+    !ifmacrodef EXE
+		!insertmacro EXE
+	!endif
 	${IfNot} ${FileExists} `$EXEDIR\App\$ProgramExecutable`
 	${AndIfNot} $UsingJavaExecutable == true
 		StrCpy $MissingFileOrPath `App\$ProgramExecutable`

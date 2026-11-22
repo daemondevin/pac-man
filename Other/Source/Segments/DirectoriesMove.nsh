@@ -11,19 +11,20 @@
 ;   This file provides support for moving folders that are configured in the Launcher.ini file.
 ; 
 
-!define Directory::BackupLocal `!insertmacro Directory::BackupLocal`
-!macro Directory::BackupLocal _LOCALDIR _SUBDIR
+;= MACROS
+!define Directory::BackupLocal `!insertmacro _Directory::BackupLocal`
+!macro _Directory::BackupLocal _LOCALDIR _SUBDIR
 	RMDir /r `${_LOCALDIR}\${_SUBDIR}.BackupBy${APPNAME}`
 	Rename `${_LOCALDIR}\${_SUBDIR}` `${_LOCALDIR}\${_SUBDIR}.BackupBy${APPNAME}`
 !macroend
-!define Directory::RestoreLocal `!insertmacro Directory::RestoreLocal`
-!macro Directory::RestoreLocal _LOCALDIR _SUBDIR
+!define Directory::RestoreLocal `!insertmacro _Directory::RestoreLocal`
+!macro _Directory::RestoreLocal _LOCALDIR _SUBDIR
 	RMDir /r `${_LOCALDIR}\${_SUBDIR}`
 	Rename `${_LOCALDIR}\${_SUBDIR}.BackupBy${APPNAME}` `${_LOCALDIR}\${_SUBDIR}`
 	RMDir `${_LOCALDIR}`
 !macroend
-!define Directory::BackupPortable `!insertmacro Directory::BackupPortable`
-!macro Directory::BackupPortable _LOCALDIR _SUBDIR _PORTABLEDIR _VAR1 _VAR2
+!define Directory::BackupPortable `!insertmacro _Directory::BackupPortable`
+!macro _Directory::BackupPortable _LOCALDIR _SUBDIR _PORTABLEDIR _VAR1 _VAR2
 	IfFileExists `${_LOCALDIR}\${_SUBDIR}` 0 +17
 	Push `${_PORTABLEDIR}`
 	Call Root
@@ -42,8 +43,8 @@
 	CopyFiles /SILENT `${_LOCALDIR}\${_SUBDIR}\*.*` `${_PORTABLEDIR}`
 	RMDir `${_LOCALDIR}`
 !macroend
-!define Directory::RestorePortable `!insertmacro Directory::RestorePortable`
-!macro Directory::RestorePortable _LOCALDIR _SUBDIR _PORTABLEDIR _VAR1 _VAR2
+!define Directory::RestorePortable `!insertmacro _Directory::RestorePortable`
+!macro _Directory::RestorePortable _LOCALDIR _SUBDIR _PORTABLEDIR _VAR1 _VAR2
 	IfFileExists `${_PORTABLEDIR}` 0 +14
 	Push `${_PORTABLEDIR}`
 	Call Root
@@ -59,6 +60,8 @@
 	CreateDirectory `${_LOCALDIR}\${_SUBDIR}`
 	CopyFiles /SILENT `${_PORTABLEDIR}\*.*` `${_LOCALDIR}\${_SUBDIR}`
 !macroend
+
+;= FUNCTIONS
 Function Root
 	!macro _Root _PATH _RET
 		Push `${_PATH}`
@@ -95,6 +98,7 @@ Function Root
 	Pop $1
 	Exch $0
 FunctionEnd
+
 ${SegmentFile}
 !macro _DirectoriesMove_Start
 	StrCmpS $0 - +3
@@ -103,7 +107,9 @@ ${SegmentFile}
 	ExpandEnvStrings $1 $1
 !macroend
 ${SegmentPrePrimary}
-	${InsertMacroIfExists} PreDirMove
+	!ifmacrodef PreDirMove
+		!insertmacro PreDirMove
+	!endif
 	${ForEachINIPair} DirectoriesMove $0 $1
 		!insertmacro _DirectoriesMove_Start
 		StrCmp $0 ${SET} 0 +2
@@ -158,10 +164,14 @@ ${SegmentPrePrimary}
 			${EndIf}
 		${EndIf}
 	${NextINIPair}
-	${InsertMacroIfExists} UnPreDirMove
+	!ifmacrodef UnPreDirMove
+		!insertmacro UnPreDirMove
+	!endif
 !macroend
 ${SegmentPostPrimary}
-	${InsertMacroIfExists} PostDirMove
+	!ifmacrodef PostDirMove
+		!insertmacro PostDirMove
+	!endif
 	${ForEachINIPair} DirectoriesMove $0 $1
 		!insertmacro _DirectoriesMove_Start
 		StrLen $R0 $EXEDIR
@@ -200,5 +210,7 @@ ${SegmentPostPrimary}
 			Rename $3 $4\$2
 		${NextDirectory}
 	${NextINIPair}
-	${InsertMacroIfExists} UnPostDirMove
+	!ifmacrodef UnPostDirMove
+		!insertmacro UnPostDirMove
+	!endif
 !macroend

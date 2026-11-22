@@ -12,13 +12,11 @@
 ; 
 
 !ifndef SHCNE_ASSOCCHANGED
-    !define SHCNE_ASSOCCHANGED 0x08000000
+	!define SHCNE_ASSOCCHANGED 0x08000000
 !endif
-
 !ifndef SHCNF_IDLIST
-    !define SHCNF_IDLIST 0
+	!define SHCNF_IDLIST 0
 !endif
-
 
 ${SegmentFile}
 ${SegmentPreExec}

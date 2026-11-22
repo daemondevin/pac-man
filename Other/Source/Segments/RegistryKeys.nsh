@@ -12,13 +12,11 @@
 ; 
 
 !ifndef PAF
-    !define PAF HKCU\Software\PortableApps.com
+	!define PAF HKCU\Software\PortableApps.com
 !endif
-
 !ifndef PAFKEYS
-    !define PAFKEYS ${PAF}\Keys
+	!define PAFKEYS ${PAF}\Keys
 !endif
-
 
 ${SegmentFile}
 ${SegmentPrePrimary}

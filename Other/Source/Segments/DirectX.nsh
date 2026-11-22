@@ -16,7 +16,9 @@
 ;
 
 !ifdef DIRECTX
-${DefineIfNot} REGSVR `$SYSDIR\regsvr32.exe`
+!ifndef REGSVR
+	!define REGSVR `$SYSDIR\regsvr32.exe`
+!endif
 
 ${SegmentFile}
 ${SegmentPrePrimary}

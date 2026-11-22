@@ -13,7 +13,9 @@
 
 ${SegmentFile}
 ${SegmentPostPrimary}
-	${InsertMacroIfExists} DirCleanup
+	!ifmacrodef DirCleanup
+		!insertmacro DirCleanup
+	!endif
 	StrCpy $R0 1
 	${Do}
 		ClearErrors

@@ -8,7 +8,7 @@
 ; 
 ; SEGMENT
 ;   RegistryValueBackupDelete.nsh
-;   This file reads the CompilerWrapper.ini file and handles the registry values that get backed up and restored later.
+;   This file handles the registry values that get backed up and restored later.
 ; 
 
 ${SegmentFile}

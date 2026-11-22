@@ -11,6 +11,7 @@
 ;   This file allows registry support in the applicable registry segments.
 ; 
 
+!ifdef SEGMENTS_REGISTRY
 ${SegmentFile}
 ${SegmentPre}
 	ReadINIStr $0 `${LAUNCHER}` Activate Registry
@@ -58,3 +59,4 @@ ${SegmentPre}
 	!insertmacro _= $_LOGICLIB_TEMP 0 `${_t}` `${_f}`
 !macroend
 !define RegistryKeyExists `"" LL_RegistryKeyExists`
+!endif

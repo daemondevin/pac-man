@@ -1,5 +1,3 @@
-# Executables shouldn't go in the repository
-/*.exe
 # Nor should Vim swap files (what a disaster that would be)
 /.*.swp
 /.swp
@@ -9,6 +7,16 @@
 /*.orig
 
 /*.pyc
+
+*.pem
+*.pfx
+*.crt
+
+/Other/Source/bin/keys
+/Other/Source/bin/signtool/*.dll
+/Other/Source/bin/signtool/*.manifest
+/Other/Source/bin/signtool/*.exe
+/Other/Source/contrib/certificates/**
 
 /Data/**
 

@@ -1,1 +1,1 @@
-Download SignTool from the Windows Software Development Kit (SDK) and copy those files here.
+this is from PSDK for win8.1

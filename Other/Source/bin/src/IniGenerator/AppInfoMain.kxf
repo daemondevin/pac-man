@@ -1,0 +1,2111 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<object type="TAForm" name="AppInfoMain">
+	<properties>
+		<property name="Left" vt="Int16">316</property>
+		<property name="Top" vt="Int16">336</property>
+		<property name="Width" vt="Int16">1055</property>
+		<property name="Height" vt="Int16">639</property>
+		<property name="Caption" vt="String">AppInfoMain</property>
+		<property name="Color" vt="Ident">cl3DLight</property>
+		<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+		<property name="Font.Color" vt="Ident">clWindowText</property>
+		<property name="Font.Height" vt="Int8">-13</property>
+		<property name="Font.Name" vt="String">Segoe UI</property>
+		<property name="Font.Style" vt="Set"/>
+		<property name="OldCreateOrder" vt="False">False</property>
+		<property name="Visible" vt="True">True</property>
+		<property name="OnClose" vt="String">AppInfoMainClose</property>
+		<property name="Style" vt="Int32">-1798701056</property>
+		<property name="ExStyle" vt="Int16">256</property>
+		<property name="Version" vt="String">1.04</property>
+		<property name="FormOptOnEvent" vt="False">False</property>
+		<property name="FormOptExpVars" vt="False">False</property>
+		<property name="FormOptPopulate" vt="True">True</property>
+		<property name="FormOptVarsForSet" vt="False">False</property>
+		<property name="FormOptIndentChar" vt="Int8">1</property>
+		<property name="FormOptIndentCount" vt="Int8">4</property>
+		<property name="FormOptIndentInit" vt="Int8">0</property>
+		<property name="FormOptVarScope" vt="Int8">2</property>
+		<property name="Resizing" vt="Set"/>
+		<property name="PixelsPerInch" vt="Int8">96</property>
+		<property name="TextHeight" vt="Int8">17</property>
+	</properties>
+	<components>
+		<object type="TAGroup" name="DependanciesGroup">
+			<properties>
+				<property name="Left" vt="Int16">230</property>
+				<property name="Top" vt="Int16">278</property>
+				<property name="Width" vt="Int16">236</property>
+				<property name="Height" vt="Int16">279</property>
+				<property name="CtrlStyle" vt="Int32">1342308359</property>
+				<property name="CtrlExStyle" vt="Int8">0</property>
+				<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+				<property name="Font.Color" vt="Ident">clWindowText</property>
+				<property name="Font.Height" vt="Int8">-13</property>
+				<property name="Font.Name" vt="String">Segoe UI Semibold</property>
+				<property name="Font.Style" vt="Set">fsBold</property>
+				<property name="TabOrder" vt="Int8">0</property>
+				<property name="Resizing" vt="Set"/>
+			</properties>
+			<components>
+				<object type="TALabel" name="DependenciesLabel">
+					<properties>
+						<property name="Left" vt="Int8">44</property>
+						<property name="Top" vt="Int8">20</property>
+						<property name="Width" vt="Int16">144</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">[Dependencies]</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-19</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">0</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAIcon" name="Icon5">
+					<properties>
+						<property name="Left" vt="Int8">10</property>
+						<property name="Top" vt="Int8">17</property>
+						<property name="Width" vt="Int8">32</property>
+						<property name="Height" vt="Int8">32</property>
+						<property name="CtrlStyle" vt="Int32">1342374147</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="PicturePath" vt="String">C:\Users\Devin\Documents\Axialis Librarian\Icons\INI Generator\Dependencies.ico</property>
+						<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+						<property name="TabOrder" vt="Int8">1</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="Label3">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int8">54</property>
+						<property name="Width" vt="Int16">212</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">Java Runtime Environment</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">2</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TACombo" name="JavaCombo">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int8">75</property>
+						<property name="Width" vt="Int16">212</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Hint" vt="String">Add support for the Java Runtime Environment</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ItemHeight" vt="Int8">17</property>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">3</property>
+						<property name="Text" vt="String">none</property>
+						<property name="Items.Strings" vt="List">
+							<list>
+								<li vt="String">find</li>
+								<li vt="String">require</li>
+								<li vt="String">none</li>
+							</list>
+						</property>
+						<property name="CtrlStyle" vt="Int32">1342374466</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="Label4">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int8">110</property>
+						<property name="Width" vt="Int16">212</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">Java Development Kit</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">4</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TACombo" name="JDKCombo">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int16">131</property>
+						<property name="Width" vt="Int16">212</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Hint" vt="String">Add support for the Java Development Kit</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ItemHeight" vt="Int8">17</property>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">5</property>
+						<property name="Text" vt="String">none</property>
+						<property name="Items.Strings" vt="List">
+							<list>
+								<li vt="String">find</li>
+								<li vt="String">require</li>
+								<li vt="String">none</li>
+							</list>
+						</property>
+						<property name="CtrlStyle" vt="Int32">1342374466</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="Label5">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int16">166</property>
+						<property name="Width" vt="Int16">212</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">.NET Developer Platform</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">6</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TACombo" name="Combo4">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int16">187</property>
+						<property name="Width" vt="Int16">212</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Hint" vt="String">Add support for .NET developer platform</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ItemHeight" vt="Int8">17</property>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">7</property>
+						<property name="Text" vt="String">none</property>
+						<property name="Items.Strings" vt="List">
+							<list>
+								<li vt="String">find</li>
+								<li vt="String">require</li>
+								<li vt="String">none</li>
+							</list>
+						</property>
+						<property name="CtrlStyle" vt="Int32">1342374466</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="Label6">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int16">222</property>
+						<property name="Width" vt="Int16">212</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">VC++ Runtime Environment</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">8</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TACombo" name="Combo5">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int16">243</property>
+						<property name="Width" vt="Int16">212</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Hint" vt="String">Can this program change directories? If not, warn the user?</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ItemHeight" vt="Int8">17</property>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">9</property>
+						<property name="Text" vt="String">none</property>
+						<property name="Items.Strings" vt="List">
+							<list>
+								<li vt="String">find</li>
+								<li vt="String">require</li>
+								<li vt="String">none</li>
+							</list>
+						</property>
+						<property name="CtrlStyle" vt="Int32">1342374466</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAButton" name="DependenciesHelpButton">
+					<properties>
+						<property name="Left" vt="Int16">196</property>
+						<property name="Top" vt="Int8">22</property>
+						<property name="Width" vt="Int8">27</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Cursor" vt="Ident">crHelp</property>
+						<property name="Hint" vt="String">[Dependencies] Help</property>
+						<property name="TabOrder" vt="Int8">10</property>
+						<property name="OnClick" vt="String">DependenciesHelpButtonClick</property>
+						<property name="Color" vt="Ident">cl3DLight</property>
+						<property name="CtrlStyle" vt="Int32">1342406720</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="PicturePath" vt="String">D:\PortableApps\pac-man-master-rewrite\Other\Source\bin\src\IniGenerator\Help.ico</property>
+						<property name="PictureIconSize" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+			</components>
+		</object>
+		<object type="TAGroup" name="DetailsGroup">
+			<properties>
+				<property name="Left" vt="Int16">230</property>
+				<property name="Top" vt="Int8">54</property>
+				<property name="Width" vt="Int16">580</property>
+				<property name="Height" vt="Int16">223</property>
+				<property name="CtrlStyle" vt="Int32">1342308359</property>
+				<property name="CtrlExStyle" vt="Int8">0</property>
+				<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+				<property name="Font.Color" vt="Ident">clWindowText</property>
+				<property name="Font.Height" vt="Int8">-13</property>
+				<property name="Font.Name" vt="String">Segoe UI Semibold</property>
+				<property name="Font.Style" vt="Set">fsBold</property>
+				<property name="TabOrder" vt="Int8">1</property>
+				<property name="Resizing" vt="Set"/>
+			</properties>
+			<components>
+				<object type="TALabel" name="NameLabel">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int8">55</property>
+						<property name="Width" vt="Int16">180</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">Name:</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">0</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAInput" name="NameInput">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int8">75</property>
+						<property name="Width" vt="Int16">180</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Cursor" vt="Ident">crIBeam</property>
+						<property name="Hint" vt="String">Should be the same as AppName in Launcher.ini</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">1</property>
+						<property name="CtrlStyle" vt="Int32">1350762624</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="AppIDLabel">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int8">105</property>
+						<property name="Width" vt="Int16">180</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">AppID</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">2</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAInput" name="AppIDInput">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int8">127</property>
+						<property name="Width" vt="Int16">179</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Hint" vt="String">Globally unique id for the application. Generally just the name without spaces</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">3</property>
+						<property name="CtrlStyle" vt="Int32">1350762624</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="PublisherLabel">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int16">156</property>
+						<property name="Width" vt="Int16">180</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">Publisher</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">4</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAInput" name="PublisherInput">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int16">178</property>
+						<property name="Width" vt="Int16">180</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Hint" vt="String">The name of the spplication's creator. Either a company's or the software developer</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">5</property>
+						<property name="CtrlStyle" vt="Int32">1350762624</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="HomepageLabel">
+					<properties>
+						<property name="Left" vt="Int16">200</property>
+						<property name="Top" vt="Int8">55</property>
+						<property name="Width" vt="Int16">180</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">Homepage</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">6</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAInput" name="HomepageInput">
+					<properties>
+						<property name="Left" vt="Int16">200</property>
+						<property name="Top" vt="Int8">75</property>
+						<property name="Width" vt="Int16">180</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Hint" vt="String">The publisher's website</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">7</property>
+						<property name="CtrlStyle" vt="Int32">1350762624</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="LanguageLabel">
+					<properties>
+						<property name="Left" vt="Int16">388</property>
+						<property name="Top" vt="Int8">55</property>
+						<property name="Width" vt="Int16">180</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">Language</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">8</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TACombo" name="LanguageCombo">
+					<properties>
+						<property name="Left" vt="Int16">388</property>
+						<property name="Top" vt="Int8">75</property>
+						<property name="Width" vt="Int16">180</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Hint" vt="String">The language the app is available in</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ItemHeight" vt="Int8">17</property>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">9</property>
+						<property name="Text" vt="String">Multilingual</property>
+						<property name="Items.Strings" vt="List">
+							<list>
+								<li vt="String">Afrikaans</li>
+								<li vt="String">Albanian</li>
+								<li vt="String">Arabic</li>
+								<li vt="String">Armenian</li>
+								<li vt="String">Basque</li>
+								<li vt="String">Belarusian</li>
+								<li vt="String">Bosnian</li>
+								<li vt="String">Breton</li>
+								<li vt="String">Bulgarian</li>
+								<li vt="String">Catalan</li>
+								<li vt="String">Cibemba</li>
+								<li vt="String">Croatian</li>
+								<li vt="String">Czech</li>
+								<li vt="String">Danish</li>
+								<li vt="String">Dutch</li>
+								<li vt="String">Efik</li>
+								<li vt="String">English</li>
+								<li vt="String">Estonian</li>
+								<li vt="String">Farsi</li>
+								<li vt="String">Finnish</li>
+								<li vt="String">French</li>
+								<li vt="String">Galician</li>
+								<li vt="String">Georgian</li>
+								<li vt="String">German</li>
+								<li vt="String">Greek</li>
+								<li vt="String">Hebrew</li>
+								<li vt="String">Hungarian</li>
+								<li vt="String">Icelandic</li>
+								<li vt="String">Igbo</li>
+								<li vt="String">Indonesian</li>
+								<li vt="String">Irish</li>
+								<li vt="String">Italian</li>
+								<li vt="String">Japanese</li>
+								<li vt="String">Khmer</li>
+								<li vt="String">Korean</li>
+								<li vt="String">Kurdish</li>
+								<li vt="String">Latvian</li>
+								<li vt="String">Lithuanian</li>
+								<li vt="String">Luxembourgish</li>
+								<li vt="String">Macedonian</li>
+								<li vt="String">Malagasy</li>
+								<li vt="String">Malay</li>
+								<li vt="String">Mongolian</li>
+								<li vt="String">Multilingual</li>
+								<li vt="String">Norwegian</li>
+								<li vt="String">NorwegianNynorsk</li>
+								<li vt="String">Pashto</li>
+								<li vt="String">Polish</li>
+								<li vt="String">Portuguese</li>
+								<li vt="String">PortugueseBR</li>
+								<li vt="String">Romanian</li>
+								<li vt="String">Russian</li>
+								<li vt="String">Serbian</li>
+								<li vt="String">SerbianLatin</li>
+								<li vt="String">SimpChinese</li>
+								<li vt="String">Slovak</li>
+								<li vt="String">Slovenian</li>
+								<li vt="String">Spanish</li>
+								<li vt="String">SpanishInternational</li>
+								<li vt="String">Swahili</li>
+								<li vt="String">Swedish</li>
+								<li vt="String">Thai</li>
+								<li vt="String">TradChinese</li>
+								<li vt="String">Turkish</li>
+								<li vt="String">Ukranian</li>
+								<li vt="String">Uzbek</li>
+								<li vt="String">Valencian</li>
+								<li vt="String">Vietnamese</li>
+								<li vt="String">Welsh</li>
+								<li vt="String">Yoruba</li>
+							</list>
+						</property>
+						<property name="CtrlStyle" vt="Int32">1344471618</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="CategoryLabel">
+					<properties>
+						<property name="Left" vt="Int16">200</property>
+						<property name="Top" vt="Int8">105</property>
+						<property name="Width" vt="Int16">180</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">Category</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">10</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TACombo" name="CategoryCombo">
+					<properties>
+						<property name="Left" vt="Int16">200</property>
+						<property name="Top" vt="Int8">127</property>
+						<property name="Width" vt="Int16">180</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Hint" vt="String">The category that the application falls under</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ItemHeight" vt="Int8">17</property>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">11</property>
+						<property name="Items.Strings" vt="List">
+							<list>
+								<li vt="String">Accessibility</li>
+								<li vt="String">Development</li>
+								<li vt="String">Education</li>
+								<li vt="String">Games</li>
+								<li vt="String">Graphics &amp; Pictures</li>
+								<li vt="String">Internet</li>
+								<li vt="String">Music &amp; Video</li>
+								<li vt="String">Office</li>
+								<li vt="String">Security</li>
+								<li vt="String">Utilities</li>
+							</list>
+						</property>
+						<property name="CtrlStyle" vt="Int32">1342374466</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="DescriptionLabel">
+					<properties>
+						<property name="Left" vt="Int16">200</property>
+						<property name="Top" vt="Int16">156</property>
+						<property name="Width" vt="Int16">180</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">Description</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">12</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="TrademarksLabel">
+					<properties>
+						<property name="Left" vt="Int16">388</property>
+						<property name="Top" vt="Int8">105</property>
+						<property name="Width" vt="Int16">180</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">Trademarks</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">13</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="InstallTypeLabel">
+					<properties>
+						<property name="Left" vt="Int16">388</property>
+						<property name="Top" vt="Int16">156</property>
+						<property name="Width" vt="Int16">180</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">InstallType</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">14</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="DetailsLabel">
+					<properties>
+						<property name="Left" vt="Int8">44</property>
+						<property name="Top" vt="Int8">20</property>
+						<property name="Width" vt="Int16">360</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">[Details]</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-19</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">15</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAButton" name="DetailsHelpButton">
+					<properties>
+						<property name="Left" vt="Int16">540</property>
+						<property name="Top" vt="Int8">22</property>
+						<property name="Width" vt="Int8">27</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Cursor" vt="Ident">crHelp</property>
+						<property name="Hint" vt="String">[Details] Help</property>
+						<property name="TabOrder" vt="Int8">16</property>
+						<property name="OnClick" vt="String">DetailsHelpButtonClick</property>
+						<property name="Color" vt="Ident">cl3DLight</property>
+						<property name="CtrlStyle" vt="Int32">1342406730</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="PicturePath" vt="String">D:\PortableApps\pac-man-master-rewrite\Other\Source\bin\src\IniGenerator\Help.ico</property>
+						<property name="PictureIconSize" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAIcon" name="DetailsIcon">
+					<properties>
+						<property name="Left" vt="Int8">10</property>
+						<property name="Top" vt="Int8">17</property>
+						<property name="Width" vt="Int8">32</property>
+						<property name="Height" vt="Int8">32</property>
+						<property name="CtrlStyle" vt="Int32">1342374147</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="PicturePath" vt="String">C:\Users\Devin\Documents\Axialis Librarian\Icons\INI Generator\FileWrite.ico</property>
+						<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+						<property name="TabOrder" vt="Int8">17</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAInput" name="DescriptionInput">
+					<properties>
+						<property name="Left" vt="Int16">200</property>
+						<property name="Top" vt="Int16">178</property>
+						<property name="Width" vt="Int16">180</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Hint" vt="String">Brief description of what the application is. Maximum of 512 characters</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="MaxLength" vt="Int16">512</property>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">18</property>
+						<property name="CtrlStyle" vt="Int32">1350762624</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAInput" name="TrademarksInput">
+					<properties>
+						<property name="Left" vt="Int16">388</property>
+						<property name="Top" vt="Int8">127</property>
+						<property name="Width" vt="Int16">180</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Hint" vt="String">Any trademark notifications that should appear</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">19</property>
+						<property name="CtrlStyle" vt="Int32">1350762624</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAInput" name="InstallTypeInput">
+					<properties>
+						<property name="Left" vt="Int16">388</property>
+						<property name="Top" vt="Int16">178</property>
+						<property name="Width" vt="Int16">180</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Hint" vt="String">Specific install type. For example: Mozilla Firefox Developer Edition or JDK 25-LTS</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="MaxLength" vt="Int16">512</property>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">20</property>
+						<property name="CtrlStyle" vt="Int32">1350762624</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+			</components>
+		</object>
+		<object type="TAGroup" name="LicenseGroup">
+			<properties>
+				<property name="Left" vt="Int8">10</property>
+				<property name="Top" vt="Int16">374</property>
+				<property name="Width" vt="Int16">212</property>
+				<property name="Height" vt="Int16">183</property>
+				<property name="CtrlStyle" vt="Int32">1342308359</property>
+				<property name="CtrlExStyle" vt="Int8">0</property>
+				<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+				<property name="Font.Color" vt="Ident">clWindowText</property>
+				<property name="Font.Height" vt="Int8">-13</property>
+				<property name="Font.Name" vt="String">Segoe UI Semibold</property>
+				<property name="Font.Style" vt="Set">fsBold</property>
+				<property name="TabOrder" vt="Int8">2</property>
+				<property name="Resizing" vt="Set"/>
+			</properties>
+			<components>
+				<object type="TALabel" name="LicenseLabel">
+					<properties>
+						<property name="Left" vt="Int8">44</property>
+						<property name="Top" vt="Int8">20</property>
+						<property name="Width" vt="Int8">88</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">[License]</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-19</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">0</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAIcon" name="LicenseIcon">
+					<properties>
+						<property name="Left" vt="Int8">10</property>
+						<property name="Top" vt="Int8">17</property>
+						<property name="Width" vt="Int8">32</property>
+						<property name="Height" vt="Int8">32</property>
+						<property name="CtrlStyle" vt="Int32">1342374147</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="PicturePath" vt="String">C:\Users\Devin\Documents\Axialis Librarian\Icons\INI Generator\License.ico</property>
+						<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+						<property name="TabOrder" vt="Int8">1</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAButton" name="LicenseHelpButton">
+					<properties>
+						<property name="Left" vt="Int16">172</property>
+						<property name="Top" vt="Int8">22</property>
+						<property name="Width" vt="Int8">27</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Cursor" vt="Ident">crHelp</property>
+						<property name="Hint" vt="String">[License] Help</property>
+						<property name="TabOrder" vt="Int8">2</property>
+						<property name="Color" vt="Ident">cl3DLight</property>
+						<property name="CtrlStyle" vt="Int32">1342406720</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="PicturePath" vt="String">D:\PortableApps\pac-man-master-rewrite\Other\Source\bin\src\IniGenerator\Help.ico</property>
+						<property name="PictureIconSize" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TACheckbox" name="ShareableCheckbox">
+					<properties>
+						<property name="Left" vt="Int8">20</property>
+						<property name="Top" vt="Int8">81</property>
+						<property name="Width" vt="Int16">180</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="Hint" vt="String">Can this portableapp be copied from one drive to another (without the Data directory)?</property>
+						<property name="Caption" vt="String">Shareable</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">3</property>
+						<property name="CtrlStyle" vt="Int32">1342242819</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TACheckbox" name="FreewareCheckbox">
+					<properties>
+						<property name="Left" vt="Int8">20</property>
+						<property name="Top" vt="Int16">131</property>
+						<property name="Width" vt="Int16">180</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="Hint" vt="String">Is the application free (no cost)?</property>
+						<property name="Caption" vt="String">Freeware</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">4</property>
+						<property name="CtrlStyle" vt="Int32">1342242819</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TACheckbox" name="OpenSourceCheckbox">
+					<properties>
+						<property name="Left" vt="Int8">20</property>
+						<property name="Top" vt="Int8">106</property>
+						<property name="Width" vt="Int16">180</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="Hint" vt="String">Is the application fully open source under an OSI approved license?</property>
+						<property name="Caption" vt="String">Open Source</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">5</property>
+						<property name="CtrlStyle" vt="Int32">1342242819</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TACheckbox" name="EULACheckbox">
+					<properties>
+						<property name="Left" vt="Int8">20</property>
+						<property name="Top" vt="Int8">58</property>
+						<property name="Width" vt="Int16">180</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="Hint" vt="String">Does this portableapp have an End User License Agreement?</property>
+						<property name="Caption" vt="String">EULA</property>
+						<property name="Color" vt="Ident">clBtnFace</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentColor" vt="False">False</property>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">6</property>
+						<property name="CtrlStyle" vt="Int32">1342242819</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TACheckbox" name="CommercialUseCheckbox">
+					<properties>
+						<property name="Left" vt="Int8">20</property>
+						<property name="Top" vt="Int16">154</property>
+						<property name="Width" vt="Int16">180</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="Hint" vt="String">Is the application allowed to be used in a commercial environment?</property>
+						<property name="Caption" vt="String">Commercial Use</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">7</property>
+						<property name="CtrlStyle" vt="Int32">1342242819</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+			</components>
+		</object>
+		<object type="TAGroup" name="FormatGroup">
+			<properties>
+				<property name="Left" vt="Int8">10</property>
+				<property name="Top" vt="Int8">54</property>
+				<property name="Width" vt="Int16">212</property>
+				<property name="Height" vt="Int16">161</property>
+				<property name="CtrlStyle" vt="Int32">1342308359</property>
+				<property name="CtrlExStyle" vt="Int8">0</property>
+				<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+				<property name="Font.Color" vt="Ident">clWindowText</property>
+				<property name="Font.Height" vt="Int8">-13</property>
+				<property name="Font.Name" vt="String">Segoe UI Semibold</property>
+				<property name="Font.Style" vt="Set">fsBold</property>
+				<property name="TabOrder" vt="Int8">3</property>
+				<property name="Resizing" vt="Set"/>
+			</properties>
+			<components>
+				<object type="TALabel" name="FormatLabel">
+					<properties>
+						<property name="Left" vt="Int8">44</property>
+						<property name="Top" vt="Int8">20</property>
+						<property name="Width" vt="Int8">88</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">[Format]</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-19</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">0</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAIcon" name="Icon7">
+					<properties>
+						<property name="Left" vt="Int8">10</property>
+						<property name="Top" vt="Int8">17</property>
+						<property name="Width" vt="Int8">32</property>
+						<property name="Height" vt="Int8">32</property>
+						<property name="CtrlStyle" vt="Int32">1342374147</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="PicturePath" vt="String">C:\Users\Devin\Documents\Axialis Librarian\Icons\INI Generator\PortableApps.ico</property>
+						<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+						<property name="TabOrder" vt="Int8">1</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAButton" name="FormatHelpButton">
+					<properties>
+						<property name="Left" vt="Int16">172</property>
+						<property name="Top" vt="Int8">22</property>
+						<property name="Width" vt="Int8">27</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Cursor" vt="Ident">crHelp</property>
+						<property name="Hint" vt="String">[Format] Help</property>
+						<property name="TabOrder" vt="Int8">2</property>
+						<property name="OnClick" vt="String">FormatHelpButtonClick</property>
+						<property name="Color" vt="Ident">cl3DLight</property>
+						<property name="CtrlStyle" vt="Int32">1342406784</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="PicturePath" vt="String">D:\PortableApps\pac-man-master-rewrite\Other\Source\bin\src\IniGenerator\Help.bmp</property>
+						<property name="PictureIconSize" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="TypeLabel">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int8">55</property>
+						<property name="Width" vt="Int16">188</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="Hint" vt="String">PortableApps.comFormat</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">Type</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">3</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAInput" name="PAFTypeInput">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int8">75</property>
+						<property name="Width" vt="Int16">188</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Cursor" vt="Ident">crIBeam</property>
+						<property name="Hint" vt="String">PortableApps.comFormat</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">4</property>
+						<property name="Text" vt="String">PortableApps.comFormat</property>
+						<property name="CtrlStyle" vt="Int32">1350764672</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="DisplayVersionLabel">
+					<properties>
+						<property name="Left" vt="Int8">11</property>
+						<property name="Top" vt="Int8">105</property>
+						<property name="Width" vt="Int16">188</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="Hint" vt="String">The version the PortableApps.com Format  is in</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">Version</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">5</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAInput" name="PAFVersionInput">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int8">127</property>
+						<property name="Width" vt="Int16">188</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Cursor" vt="Ident">crIBeam</property>
+						<property name="Hint" vt="String">The version of the PortableApps.com Format is in</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">6</property>
+						<property name="Text" vt="String">3.9</property>
+						<property name="CtrlStyle" vt="Int32">1350770816</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+			</components>
+		</object>
+		<object type="TAGroup" name="SpecialPathsGroup">
+			<properties>
+				<property name="Left" vt="Int16">818</property>
+				<property name="Top" vt="Int8">54</property>
+				<property name="Width" vt="Int16">212</property>
+				<property name="Height" vt="Int8">121</property>
+				<property name="CtrlStyle" vt="Int32">1342308359</property>
+				<property name="CtrlExStyle" vt="Int8">0</property>
+				<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+				<property name="Font.Color" vt="Ident">clWindowText</property>
+				<property name="Font.Height" vt="Int8">-13</property>
+				<property name="Font.Name" vt="String">Segoe UI Semibold</property>
+				<property name="Font.Style" vt="Set">fsBold</property>
+				<property name="TabOrder" vt="Int8">4</property>
+				<property name="Resizing" vt="Set"/>
+			</properties>
+			<components>
+				<object type="TALabel" name="SpecialPathsLabel">
+					<properties>
+						<property name="Left" vt="Int8">44</property>
+						<property name="Top" vt="Int8">20</property>
+						<property name="Width" vt="Int16">128</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">[SpecialPaths]</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-19</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">0</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAIcon" name="Icon8">
+					<properties>
+						<property name="Left" vt="Int8">10</property>
+						<property name="Top" vt="Int8">17</property>
+						<property name="Width" vt="Int8">32</property>
+						<property name="Height" vt="Int8">32</property>
+						<property name="CtrlStyle" vt="Int32">1342374147</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="PicturePath" vt="String">C:\Users\Devin\Documents\Axialis Librarian\Icons\INI Generator\Plugins.ico</property>
+						<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+						<property name="TabOrder" vt="Int8">1</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAButton" name="SpecialPathsHelpButton">
+					<properties>
+						<property name="Left" vt="Int16">172</property>
+						<property name="Top" vt="Int8">22</property>
+						<property name="Width" vt="Int8">27</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Cursor" vt="Ident">crHelp</property>
+						<property name="Hint" vt="String">[SpecialPaths] Help</property>
+						<property name="TabOrder" vt="Int8">2</property>
+						<property name="OnClick" vt="String">SpecialPathsHelpButtonClick</property>
+						<property name="Color" vt="Ident">cl3DLight</property>
+						<property name="CtrlStyle" vt="Int32">1342406730</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="PicturePath" vt="String">D:\PortableApps\pac-man-master-rewrite\Other\Source\bin\src\IniGenerator\Help.ico</property>
+						<property name="PictureIconSize" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="PluginsLabel">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int8">55</property>
+						<property name="Width" vt="Int16">188</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="Hint" vt="String">PortableApps.comFormat</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">Plugins</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">3</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAInput" name="PluginsInput">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int8">75</property>
+						<property name="Width" vt="Int16">188</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Cursor" vt="Ident">crIBeam</property>
+						<property name="Hint" vt="UTF8String">Path to the application’s user-added plugins directory if it is within the App directory</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">4</property>
+						<property name="Text" vt="String">none</property>
+						<property name="CtrlStyle" vt="Int32">1350762624</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+			</components>
+		</object>
+		<object type="TAGroup" name="ControlGroup">
+			<properties>
+				<property name="Left" vt="Int16">474</property>
+				<property name="Top" vt="Int16">278</property>
+				<property name="Width" vt="Int16">334</property>
+				<property name="Height" vt="Int16">279</property>
+				<property name="CtrlStyle" vt="Int32">1342308359</property>
+				<property name="CtrlExStyle" vt="Int8">0</property>
+				<property name="TabOrder" vt="Int8">5</property>
+				<property name="Resizing" vt="Set"/>
+			</properties>
+			<components>
+				<object type="TAIcon" name="Icon14">
+					<properties>
+						<property name="Left" vt="Int8">10</property>
+						<property name="Top" vt="Int8">17</property>
+						<property name="Width" vt="Int8">32</property>
+						<property name="Height" vt="Int8">32</property>
+						<property name="CtrlStyle" vt="Int32">1342374147</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="PicturePath" vt="String">C:\Users\Devin\Documents\Axialis Librarian\Icons\INI Generator\Control.ico</property>
+						<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+						<property name="TabOrder" vt="Int8">0</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="ControlLabel">
+					<properties>
+						<property name="Left" vt="Int8">44</property>
+						<property name="Top" vt="Int8">20</property>
+						<property name="Width" vt="Int8">88</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">[Control]</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-19</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">1</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAEdit" name="ControlEdit">
+					<properties>
+						<property name="Left" vt="Int8">8</property>
+						<property name="Top" vt="Int8">62</property>
+						<property name="Width" vt="Int16">313</property>
+						<property name="Height" vt="Int16">205</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="Lines.Strings" vt="List">
+							<list>
+								<li vt="String">[Control]</li>
+								<li vt="String">Icons=2</li>
+								<li vt="String">Start=AppNamePortable.exe</li>
+								<li vt="String">Start1=AppNamePortable.exe</li>
+								<li vt="String">Name1=AppName Portable</li>
+								<li vt="String">Start2=AppNamePortable2.exe</li>
+								<li vt="String">Name2=AppName Portable Other Part</li>
+							</list>
+						</property>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">2</property>
+						<property name="CtrlStyle" vt="Int32">1345523908</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAButton" name="ControlHelpButton">
+					<properties>
+						<property name="Left" vt="Int16">290</property>
+						<property name="Top" vt="Int8">22</property>
+						<property name="Width" vt="Int8">27</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Cursor" vt="Ident">crHelp</property>
+						<property name="Hint" vt="String">[Control] Help</property>
+						<property name="TabOrder" vt="Int8">3</property>
+						<property name="Color" vt="Ident">cl3DLight</property>
+						<property name="CtrlStyle" vt="Int32">1342406720</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="PicturePath" vt="String">D:\PortableApps\pac-man-master-rewrite\Other\Source\bin\src\IniGenerator\Help.ico</property>
+						<property name="PictureIconSize" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+			</components>
+		</object>
+		<object type="TAGroup" name="VersionGroup">
+			<properties>
+				<property name="Left" vt="Int8">10</property>
+				<property name="Top" vt="Int16">215</property>
+				<property name="Width" vt="Int16">212</property>
+				<property name="Height" vt="Int16">159</property>
+				<property name="CtrlStyle" vt="Int32">1342341127</property>
+				<property name="CtrlExStyle" vt="Int8">0</property>
+				<property name="TabOrder" vt="Int8">6</property>
+				<property name="Resizing" vt="Set"/>
+			</properties>
+			<components>
+				<object type="TALabel" name="VersionLabe">
+					<properties>
+						<property name="Left" vt="Int8">44</property>
+						<property name="Top" vt="Int8">20</property>
+						<property name="Width" vt="Int8">88</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">[Version]</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-19</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">0</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAIcon" name="Icon6">
+					<properties>
+						<property name="Left" vt="Int8">10</property>
+						<property name="Top" vt="Int8">17</property>
+						<property name="Width" vt="Int8">32</property>
+						<property name="Height" vt="Int8">32</property>
+						<property name="CtrlStyle" vt="Int32">1342374147</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="PicturePath" vt="String">C:\Users\Devin\Documents\Axialis Librarian\Icons\INI Generator\Version.ico</property>
+						<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+						<property name="TabOrder" vt="Int8">1</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAButton" name="VersionHelpButton">
+					<properties>
+						<property name="Left" vt="Int16">172</property>
+						<property name="Top" vt="Int8">22</property>
+						<property name="Width" vt="Int8">27</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Cursor" vt="Ident">crHelp</property>
+						<property name="Hint" vt="String">[Version] Help</property>
+						<property name="TabOrder" vt="Int8">2</property>
+						<property name="OnClick" vt="String">VersionHelpButtonClick</property>
+						<property name="Color" vt="Ident">cl3DLight</property>
+						<property name="CtrlStyle" vt="Int32">1342406720</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="PicturePath" vt="String">D:\PortableApps\pac-man-master-rewrite\Other\Source\bin\src\IniGenerator\Help.ico</property>
+						<property name="PictureIconSize" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="PackageVersionLabel">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int8">55</property>
+						<property name="Width" vt="Int16">188</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="Hint" vt="String">PortableApps.comFormat</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">Package Version</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">3</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAInput" name="PackageVersionInput">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int8">75</property>
+						<property name="Width" vt="Int16">188</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Cursor" vt="Ident">crIBeam</property>
+						<property name="Hint" vt="String">This must be in 1.2.3.4 format with no other characters</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">4</property>
+						<property name="Text" vt="String">0.0.0.0</property>
+						<property name="CtrlStyle" vt="Int32">1350762624</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="DissplayVersionLabel">
+					<properties>
+						<property name="Left" vt="Int8">11</property>
+						<property name="Top" vt="Int8">105</property>
+						<property name="Width" vt="Int16">188</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="Hint" vt="String">The version the PortableApps.com Format  is in</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">Display Version</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">5</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAInput" name="DisplayVersionInput">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int8">127</property>
+						<property name="Width" vt="Int16">188</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Cursor" vt="Ident">crIBeam</property>
+						<property name="Hint" vt="String">The user-friendly version. For example: 1.5 Beta or 1.5 RC Rev. 2</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">6</property>
+						<property name="CtrlStyle" vt="Int32">1350762624</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+			</components>
+		</object>
+		<object type="TAIcon" name="Icon1">
+			<properties>
+				<property name="Left" vt="Int8">16</property>
+				<property name="Top" vt="Int8">7</property>
+				<property name="Width" vt="Int8">48</property>
+				<property name="Height" vt="Int8">48</property>
+				<property name="CtrlStyle" vt="Int32">1342374147</property>
+				<property name="CtrlExStyle" vt="Int8">0</property>
+				<property name="PicturePath" vt="String">C:\Users\Devin\Documents\Axialis Librarian\Icons\INI Generator\Generator.ico</property>
+				<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+				<property name="TabOrder" vt="Int8">7</property>
+			</properties>
+			<components/>
+		</object>
+		<object type="TALabel" name="">
+			<properties>
+				<property name="Left" vt="Int8">76</property>
+				<property name="Top" vt="Int8">37</property>
+				<property name="Width" vt="Int16">232</property>
+				<property name="Height" vt="Int8">18</property>
+				<property name="AutoSize" vt="False">False</property>
+				<property name="Caption" vt="String">AppInfo INI Configuration Generator </property>
+				<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+				<property name="Font.Color" vt="Ident">clGrayText</property>
+				<property name="Font.Height" vt="Int8">-11</property>
+				<property name="Font.Name" vt="String">Segoe UI</property>
+				<property name="Font.Style" vt="Set"/>
+				<property name="ParentFont" vt="False">False</property>
+				<property name="TabOrder" vt="Int8">8</property>
+				<property name="HaveVariable" vt="False">False</property>
+				<property name="CtrlStyle" vt="Int32">1342308608</property>
+				<property name="CtrlExStyle" vt="Int8">0</property>
+				<property name="Resizing" vt="Set"/>
+			</properties>
+			<components/>
+		</object>
+		<object type="TALabel" name="">
+			<properties>
+				<property name="Left" vt="Int8">76</property>
+				<property name="Top" vt="Int8">7</property>
+				<property name="Width" vt="Int16">222</property>
+				<property name="Height" vt="Int8">32</property>
+				<property name="AutoSize" vt="False">False</property>
+				<property name="Caption" vt="String">PortableApps Compiler</property>
+				<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+				<property name="Font.Color" vt="Ident">clDefault</property>
+				<property name="Font.Height" vt="Int8">-21</property>
+				<property name="Font.Name" vt="String">Segoe UI</property>
+				<property name="Font.Style" vt="Set"/>
+				<property name="ParentFont" vt="False">False</property>
+				<property name="TabOrder" vt="Int8">9</property>
+				<property name="HaveVariable" vt="False">False</property>
+				<property name="CtrlStyle" vt="Int32">1342308608</property>
+				<property name="CtrlExStyle" vt="Int8">0</property>
+				<property name="Resizing" vt="Set"/>
+			</properties>
+			<components/>
+		</object>
+		<object type="TAButton" name="SaveBtn">
+			<properties>
+				<property name="Left" vt="Int16">950</property>
+				<property name="Top" vt="Int8">15</property>
+				<property name="Width" vt="Int8">75</property>
+				<property name="Height" vt="Int8">33</property>
+				<property name="Caption" vt="String">Save</property>
+				<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+				<property name="Font.Color" vt="Ident">cl3DLight</property>
+				<property name="Font.Height" vt="Int8">-13</property>
+				<property name="Font.Name" vt="String">Segoe UI</property>
+				<property name="Font.Style" vt="Set"/>
+				<property name="ParentFont" vt="False">False</property>
+				<property name="TabOrder" vt="Int8">10</property>
+				<property name="OnClick" vt="String">Button1Click</property>
+				<property name="Color" vt="Ident">clHotLight</property>
+				<property name="CtrlStyle" vt="Int32">1342406656</property>
+				<property name="CtrlExStyle" vt="Int8">0</property>
+				<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+			</properties>
+			<components/>
+		</object>
+		<object type="TAButton" name="ClearBtn">
+			<properties>
+				<property name="Left" vt="Int16">870</property>
+				<property name="Top" vt="Int8">15</property>
+				<property name="Width" vt="Int8">75</property>
+				<property name="Height" vt="Int8">33</property>
+				<property name="Caption" vt="String">Clear</property>
+				<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+				<property name="Font.Color" vt="Ident">cl3DLight</property>
+				<property name="Font.Height" vt="Int8">-13</property>
+				<property name="Font.Name" vt="String">Segoe UI</property>
+				<property name="Font.Style" vt="Set"/>
+				<property name="ParentFont" vt="False">False</property>
+				<property name="TabOrder" vt="Int8">11</property>
+				<property name="OnClick" vt="String">Button1Click</property>
+				<property name="Color" vt="Int16">174</property>
+				<property name="CtrlStyle" vt="Int32">1342406656</property>
+				<property name="CtrlExStyle" vt="Int8">0</property>
+				<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+			</properties>
+			<components/>
+		</object>
+		<object type="TAButton" name="ImportBtn">
+			<properties>
+				<property name="Left" vt="Int16">790</property>
+				<property name="Top" vt="Int8">15</property>
+				<property name="Width" vt="Int8">75</property>
+				<property name="Height" vt="Int8">33</property>
+				<property name="Caption" vt="String">Import</property>
+				<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+				<property name="Font.Color" vt="Ident">clMenuText</property>
+				<property name="Font.Height" vt="Int8">-13</property>
+				<property name="Font.Name" vt="String">Segoe UI</property>
+				<property name="Font.Style" vt="Set"/>
+				<property name="ParentFont" vt="False">False</property>
+				<property name="TabOrder" vt="Int8">12</property>
+				<property name="OnClick" vt="String">ImportBtnClick</property>
+				<property name="Color" vt="Ident">clBtnFace</property>
+				<property name="CtrlStyle" vt="Int32">1342406656</property>
+				<property name="CtrlExStyle" vt="Int8">0</property>
+				<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+			</properties>
+			<components/>
+		</object>
+		<object type="TAButton" name="ExitBtn">
+			<properties>
+				<property name="Left" vt="Int16">950</property>
+				<property name="Top" vt="Int16">560</property>
+				<property name="Width" vt="Int8">75</property>
+				<property name="Height" vt="Int8">33</property>
+				<property name="Caption" vt="String">Exit</property>
+				<property name="TabOrder" vt="Int8">13</property>
+				<property name="OnClick" vt="String">ExitBtnClick</property>
+				<property name="Color" vt="Ident">clBtnFace</property>
+				<property name="CtrlStyle" vt="Int32">1342406656</property>
+				<property name="CtrlExStyle" vt="Int8">0</property>
+				<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+			</properties>
+			<components/>
+		</object>
+		<object type="TAButton" name="OpenLauncherGenerator">
+			<properties>
+				<property name="Left" vt="Int16">318</property>
+				<property name="Top" vt="Int8">16</property>
+				<property name="Width" vt="Int16">147</property>
+				<property name="Height" vt="Int8">33</property>
+				<property name="Caption" vt="String">Launcher Generator</property>
+				<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+				<property name="Font.Color" vt="Ident">clMenuText</property>
+				<property name="Font.Height" vt="Int8">-13</property>
+				<property name="Font.Name" vt="String">Segoe UI</property>
+				<property name="Font.Style" vt="Set"/>
+				<property name="ParentFont" vt="False">False</property>
+				<property name="TabOrder" vt="Int8">14</property>
+				<property name="OnClick" vt="String">OpenLauncherGeneratorClick</property>
+				<property name="Color" vt="Ident">clBtnFace</property>
+				<property name="CtrlStyle" vt="Int32">1342406656</property>
+				<property name="CtrlExStyle" vt="Int8">0</property>
+				<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+			</properties>
+			<components/>
+		</object>
+		<object type="TAButton" name="InstallerGenerator">
+			<properties>
+				<property name="Left" vt="Int16">472</property>
+				<property name="Top" vt="Int8">16</property>
+				<property name="Width" vt="Int16">147</property>
+				<property name="Height" vt="Int8">33</property>
+				<property name="Caption" vt="String">Installer Generator</property>
+				<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+				<property name="Font.Color" vt="Ident">clMenuText</property>
+				<property name="Font.Height" vt="Int8">-13</property>
+				<property name="Font.Name" vt="String">Segoe UI</property>
+				<property name="Font.Style" vt="Set"/>
+				<property name="ParentFont" vt="False">False</property>
+				<property name="TabOrder" vt="Int8">15</property>
+				<property name="OnClick" vt="String">InstallerGeneratorClick</property>
+				<property name="Color" vt="Ident">clBtnFace</property>
+				<property name="CtrlStyle" vt="Int32">1342406656</property>
+				<property name="CtrlExStyle" vt="Int8">0</property>
+				<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+			</properties>
+			<components/>
+		</object>
+		<object type="TAGroup" name="PublisherGroup">
+			<properties>
+				<property name="Left" vt="Int16">818</property>
+				<property name="Top" vt="Int16">174</property>
+				<property name="Width" vt="Int16">214</property>
+				<property name="Height" vt="Int16">383</property>
+				<property name="CtrlStyle" vt="Int32">1342308359</property>
+				<property name="CtrlExStyle" vt="Int8">0</property>
+				<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+				<property name="Font.Color" vt="Ident">clWindowText</property>
+				<property name="Font.Height" vt="Int8">-13</property>
+				<property name="Font.Name" vt="String">Segoe UI Semibold</property>
+				<property name="Font.Style" vt="Set">fsBold</property>
+				<property name="TabOrder" vt="Int8">16</property>
+				<property name="Resizing" vt="Set"/>
+			</properties>
+			<components>
+				<object type="TALabel" name="Label1">
+					<properties>
+						<property name="Left" vt="Int8">44</property>
+						<property name="Top" vt="Int8">20</property>
+						<property name="Width" vt="Int8">96</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">[Publisher]</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-19</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">0</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAIcon" name="PublisherIcon">
+					<properties>
+						<property name="Left" vt="Int8">10</property>
+						<property name="Top" vt="Int8">17</property>
+						<property name="Width" vt="Int8">32</property>
+						<property name="Height" vt="Int8">32</property>
+						<property name="CtrlStyle" vt="Int32">1342374147</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="PicturePath" vt="String">C:\Users\Devin\Documents\Axialis Librarian\Icons\INI Generator\Publisher.ico</property>
+						<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+						<property name="TabOrder" vt="Int8">1</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAButton" name="PublisherHelpButton">
+					<properties>
+						<property name="Left" vt="Int16">172</property>
+						<property name="Top" vt="Int8">22</property>
+						<property name="Width" vt="Int8">27</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Cursor" vt="Ident">crHelp</property>
+						<property name="Hint" vt="String">[License] Help</property>
+						<property name="TabOrder" vt="Int8">2</property>
+						<property name="Color" vt="Ident">cl3DLight</property>
+						<property name="CtrlStyle" vt="Int32">1342406720</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="PicturePath" vt="String">D:\PortableApps\pac-man-master-rewrite\Other\Source\bin\src\IniGenerator\Help.ico</property>
+						<property name="PictureIconSize" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TACheckbox" name="CertSigningCBox">
+					<properties>
+						<property name="Left" vt="Int8">68</property>
+						<property name="Top" vt="Int16">227</property>
+						<property name="Width" vt="Int8">100</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="Hint" vt="String">Check this box to sign your launcher.</property>
+						<property name="Caption" vt="String">Code Signing</property>
+						<property name="Color" vt="Ident">clBtnFace</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentColor" vt="False">False</property>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">3</property>
+						<property name="CtrlStyle" vt="Int32">1342242819</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="DeveloperLabel">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int8">55</property>
+						<property name="Width" vt="Int16">190</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">Developer:</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">4</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAInput" name="DeveloperInput">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int8">75</property>
+						<property name="Width" vt="Int16">190</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Cursor" vt="Ident">crIBeam</property>
+						<property name="Hint" vt="String">The name of the developer that created the portable application.</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">5</property>
+						<property name="CtrlStyle" vt="Int32">1350762624</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="ContributorsLabel">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int8">111</property>
+						<property name="Width" vt="Int16">190</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">Contributors:</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">6</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAInput" name="ContributorsInput">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int16">131</property>
+						<property name="Width" vt="Int16">190</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Cursor" vt="Ident">crIBeam</property>
+						<property name="Hint" vt="String">Specify anyone who has helped with the creation of the portable application.</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">7</property>
+						<property name="CtrlStyle" vt="Int32">1350762624</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAInput" name="CreatorInput">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int16">187</property>
+						<property name="Width" vt="Int16">190</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Cursor" vt="Ident">crIBeam</property>
+						<property name="Hint" vt="String">Specify the original developer of the PAF if you're updating someone else's work.</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">8</property>
+						<property name="CtrlStyle" vt="Int32">1350762624</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="CreatorLabel">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int16">167</property>
+						<property name="Width" vt="Int16">190</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">Creator:</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">9</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAInput" name="ExtensionInput">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int16">283</property>
+						<property name="Width" vt="Int16">190</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Cursor" vt="Ident">crIBeam</property>
+						<property name="Hint" vt="String">The certificate's file extension without the period (e.g. 'pfx' not '.pfx').</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">10</property>
+						<property name="CtrlStyle" vt="Int32">1350762624</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="ExtensionLabel">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int16">263</property>
+						<property name="Width" vt="Int16">190</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">Extension:</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">11</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAInput" name="TimestampInput">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int16">339</property>
+						<property name="Width" vt="Int16">190</property>
+						<property name="Height" vt="Int8">25</property>
+						<property name="Cursor" vt="Ident">crIBeam</property>
+						<property name="Hint" vt="String">The time-stamping service you would like to use. (Optional)</property>
+						<property name="Color" vt="Ident">clInactiveBorder</property>
+						<property name="Font.Charset" vt="Ident">DEFAULT_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">12</property>
+						<property name="CtrlStyle" vt="Int32">1350762624</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set">DockHeight</property>
+					</properties>
+					<components/>
+				</object>
+				<object type="TALabel" name="TimestampLabel">
+					<properties>
+						<property name="Left" vt="Int8">12</property>
+						<property name="Top" vt="Int16">319</property>
+						<property name="Width" vt="Int16">190</property>
+						<property name="Height" vt="Int8">20</property>
+						<property name="AutoSize" vt="False">False</property>
+						<property name="Caption" vt="String">Timestamp URL:</property>
+						<property name="Font.Charset" vt="Ident">ANSI_CHARSET</property>
+						<property name="Font.Color" vt="Ident">clWindowText</property>
+						<property name="Font.Height" vt="Int8">-13</property>
+						<property name="Font.Name" vt="String">Segoe UI</property>
+						<property name="Font.Style" vt="Set"/>
+						<property name="ParentFont" vt="False">False</property>
+						<property name="TabOrder" vt="Int8">13</property>
+						<property name="HaveVariable" vt="False">False</property>
+						<property name="CtrlStyle" vt="Int32">1342308608</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="Resizing" vt="Set"/>
+					</properties>
+					<components/>
+				</object>
+				<object type="TAIcon" name="Icon3">
+					<properties>
+						<property name="Left" vt="Int8">17</property>
+						<property name="Top" vt="Int16">223</property>
+						<property name="Width" vt="Int8">32</property>
+						<property name="Height" vt="Int8">32</property>
+						<property name="CtrlStyle" vt="Int32">1342374147</property>
+						<property name="CtrlExStyle" vt="Int8">0</property>
+						<property name="PicturePath" vt="String">C:\Users\Devin\Documents\Axialis Librarian\Icons\INI Generator\Certificate.ico</property>
+						<property name="Resizing" vt="Set">DockWidth, DockHeight</property>
+						<property name="TabOrder" vt="Int8">14</property>
+					</properties>
+					<components/>
+				</object>
+			</components>
+		</object>
+	</components>
+</object>

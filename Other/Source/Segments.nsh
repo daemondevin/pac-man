@@ -120,4 +120,6 @@
 
 !define OverrideExecute "!macro OverrideExecuteFunction"
 
-!include /nonfatal "${PACKAGE}\App\AppInfo\Launcher\Custom.nsh"
+!if /FileExists "${PACKAGE}\App\AppInfo\Launcher\Custom.nsh"
+    !include /nonfatal "${PACKAGE}\App\AppInfo\Launcher\Custom.nsh"
+!endif

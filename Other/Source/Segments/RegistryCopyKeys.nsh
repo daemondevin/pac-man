@@ -11,15 +11,13 @@
 ;   This file handles the copying of registry keys that are declared in the Launcher.ini file.
 ; 
 
-!ifdef RegCopy
+!ifdef SEGMENTS_REGISTRY
 !ifndef PAF
-    !define PAF `HKCU\Software\PortableApps.com`
+	!define PAF `HKCU\Software\PortableAppsCompiler`
 !endif
-
 !ifndef PAFKEYS
-    !define PAFKEYS `${PAF}\Keys`
+	!define PAFKEYS `${PAF}\Keys`
 !endif
-
 
 ${SegmentFile}
 ${SegmentPrePrimary}

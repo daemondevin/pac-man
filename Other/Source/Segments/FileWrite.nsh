@@ -13,7 +13,9 @@
 
 ${SegmentFile}
 ${SegmentPrePrimary}
-	${InsertMacroIfExists} FileWrite
+	!ifmacrodef FileWrite
+		!insertmacro FileWrite
+	!endif
 	StrCpy $R0 0
 	${Do}
 		IntOp $R0 $R0 + 1
@@ -177,5 +179,7 @@ ${SegmentPrePrimary}
 			${EndIf}
 		${NextFile}
 	${Loop}
-	${InsertMacroIfExists} PostFileWrite
+	!ifmacrodef PostFileWrite
+		!insertmacro PostFileWrite
+	!endif
 !macroend

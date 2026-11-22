@@ -11,7 +11,7 @@
 ;   This file enables support for using Java or JDK.
 ; 
 
-!ifdef JAVA
+!ifdef SEGMENTS_JAVA
 ${SegmentFile}
 ${SegmentInit}
 	ClearErrors
@@ -25,30 +25,36 @@ ${SegmentInit}
 		!endif
 		${IfNot} ${FileExists} $JavaDirectory
 			ClearErrors
-			ReadRegStr $0 HKLM "Software\JavaSoft\Java Runtime Environment" CurrentVersion
-			ReadRegStr $JavaDirectory HKLM "Software\JavaSoft\Java Runtime Environment\$0" JavaHome
-			${If} ${Errors}
-			${OrIfNot} ${FileExists} $JavaDirectory\bin\java.exe
-			${AndIfNot} ${FileExists} $JavaDirectory\bin\javaw.exe
-				ClearErrors
-				ReadEnvStr $JavaDirectory JAVA_HOME
-				${If} ${Errors}
-				${OrIfNot} ${FileExists} $JavaDirectory\bin\java.exe
-				${AndIfNot} ${FileExists} $JavaDirectory\bin\javaw.exe
-					ClearErrors
-					SearchPath $JavaDirectory java.exe
-					${IfNot} ${Errors}
-						${GetParent} $JavaDirectory $JavaDirectory
-						${GetParent} $JavaDirectory $JavaDirectory
-					${Else}
-						StrCpy $JavaDirectory $WINDIR\Java
-						${IfNot} ${FileExists} $JavaDirectory\bin\java.exe
-						${AndIfNot} ${FileExists} $JavaDirectory\bin\javaw.exe
-							StrCpy $JavaDirectory $PortableAppsDirectory\CommonFiles\Java
-						${EndIf}
-					${EndIf}
-				${EndIf}
-			${EndIf}
+            ${ReadUserConfig} $JavaDirectory JavaPath
+            ${If} ${Errors}
+            ${OrIfNot} ${FileExists} $JavaDirectory\bin\java.exe
+            ${AndIfNot} ${FileExists} $JavaDirectory\bin\javaw.exe
+                ClearErrors
+                ReadRegStr $0 HKLM "Software\JavaSoft\Java Runtime Environment" CurrentVersion
+                ReadRegStr $JavaDirectory HKLM "Software\JavaSoft\Java Runtime Environment\$0" JavaHome
+                ${If} ${Errors}
+                ${OrIfNot} ${FileExists} $JavaDirectory\bin\java.exe
+                ${AndIfNot} ${FileExists} $JavaDirectory\bin\javaw.exe
+                    ClearErrors
+                    ReadEnvStr $JavaDirectory JAVA_HOME
+                    ${If} ${Errors}
+                    ${OrIfNot} ${FileExists} $JavaDirectory\bin\java.exe
+                    ${AndIfNot} ${FileExists} $JavaDirectory\bin\javaw.exe
+                        ClearErrors
+                        SearchPath $JavaDirectory java.exe
+                        ${IfNot} ${Errors}
+                            ${GetParent} $JavaDirectory $JavaDirectory
+                            ${GetParent} $JavaDirectory $JavaDirectory
+                        ${Else}
+                            StrCpy $JavaDirectory $WINDIR\Java
+                            ${IfNot} ${FileExists} $JavaDirectory\bin\java.exe
+                            ${AndIfNot} ${FileExists} $JavaDirectory\bin\javaw.exe
+                                StrCpy $JavaDirectory $PortableAppsDirectory\CommonFiles\Java
+                            ${EndIf}
+                        ${EndIf}
+                    ${EndIf}
+                ${EndIf}
+            ${EndIf}
 		${EndIf}
 		${If} $JavaMode == require
 			${IfNot} ${FileExists} $JavaDirectory

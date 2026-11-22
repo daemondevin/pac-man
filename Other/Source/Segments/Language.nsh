@@ -11,10 +11,7 @@
 ;   This file allows support for language handling and manipulates language variables.
 ; 
 
-!ifndef _XML_LIB_
-    !include XML.nsh
-!endif
-
+${IncludeIfNotDefined} _XML_LIB_ XML.nsh
 
 ${SegmentFile}
 ${Segment.onInit}

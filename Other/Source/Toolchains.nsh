@@ -77,24 +77,24 @@
 
 ; Apply order. A toolchain's PATH entries go in front of the next one's, so
 ; earlier toolchains win when two provide the same program.
-!macro _PACToolchains
+!macro _PacToolchains
 	${RunToolchainIfEnabled} TOOLCHAINS_GIT     Git
 	${RunToolchainIfEnabled} TOOLCHAINS_PYTHON  Python
 	${RunToolchainIfEnabled} TOOLCHAINS_NODEJS  NodeJS
 	${RunToolchainIfEnabled} TOOLCHAINS_RUST    Rust
 	${RunToolchainIfEnabled} TOOLCHAINS_GO      Go
 !macroend
-!define PacToolchains `!insertmacro _PACToolchains`
+!define PacToolchains `!insertmacro _PacToolchains`
 
 ; Cleanup order, the exact reverse.
-!macro _PACToolchainsCleanup
+!macro _PacToolchainsCleanup
 	${RunToolchainIfEnabled} TOOLCHAINS_GO      Go
 	${RunToolchainIfEnabled} TOOLCHAINS_RUST    Rust
 	${RunToolchainIfEnabled} TOOLCHAINS_NODEJS  NodeJS
 	${RunToolchainIfEnabled} TOOLCHAINS_PYTHON  Python
 	${RunToolchainIfEnabled} TOOLCHAINS_GIT     Git
 !macroend
-!define PacToolchainsCleanup `!insertmacro _PACToolchainsCleanup`
+!define PacToolchainsCleanup `!insertmacro _PacToolchainsCleanup`
 
 ;= SHARED HELPERS
 ;= ################

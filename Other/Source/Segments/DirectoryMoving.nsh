@@ -11,8 +11,10 @@
 ;   This file reads/writes the last folder structure from the previous launch and sets the applicable variables.
 ; 
 
+;= VARIABLES
 Var LastDirectory
 Var CurrentDirectory
+
 ${SegmentFile}
 ${SegmentInit}
 	${GetRoot} $EXEDIR $0
@@ -41,9 +43,11 @@ ${SegmentInit}
 		${EndIf}
 	${EndIf}
 	${SetEnvironmentVariablesPath} PAL:PackagePartialDir $1
+	${SetEnvironmentVariablesPath} PAC:PackagePartialDir $1
 	${SetEnvironmentVariablesPath} PAL:LastPackagePartialDir $LastDirectory
+	${SetEnvironmentVariablesPath} PAC:LastPackagePartialDir $LastDirectory
 !macroend
 ${SegmentPrePrimary}
-	ReadEnvStr $0 PAL:PackagePartialDir
+	ReadEnvStr $0 PAC:PackagePartialDir
 	${WriteSettings} $0 LastDirectory
 !macroend

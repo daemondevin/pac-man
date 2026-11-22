@@ -11,6 +11,7 @@
 ;   This file allows support for cleaning up registry entries that are configured in the Launcher.ini file.
 ; 
 
+!ifdef SEGMENTS_REGISTRY
 ${SegmentFile}
 ${SegmentPostPrimary}
 	${InsertMacroIfExists} RegCleanup
@@ -37,3 +38,4 @@ ${SegmentPostPrimary}
 		${Loop}
 	${EndIf}
 !macroend
+!endif

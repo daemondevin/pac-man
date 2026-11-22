@@ -1,6 +1,6 @@
 ;= VARIABLES 
 ;= ################
-;Var $App
+;Var App
 
 ;= DEFINES
 ;= ################

@@ -3,7 +3,7 @@
 !define WORDREPLACE_NSH_INCLUDED
 
 Function WordReplace
-	!define WordReplace `!insertmacro WordReplaceCall`
+	!define /redef WordReplace `!insertmacro WordReplaceCall`
  
 	!macro WordReplaceCall _STRING _WORD1 _WORD2 _NUMBER _RESULT
 		Push `${_STRING}`
