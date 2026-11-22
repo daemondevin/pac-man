@@ -1,374 +1,528 @@
 <!DOCTYPE html>
-<!--IF:Template-->
-<!--
-	PAC-MAN help page template.
-
-	The PortableApps Compiler fills this in for the package it compiles and
-	writes it to the package's root as help.html. Words between double percent
-	signs are replaced with the package's details from appinfo.ini and its
-	launcher.ini, and IF blocks are kept or dropped:
-
-	  PortableApps Compiler  [Details] Name, ending in Portable
-	  %%AppName%%       the same without Portable
-	  %%AppID%%         [Details] AppID
-	  %%Launcher%%      [Control] Start, or AppID.exe
-	  %%Description%%   [Details] Description
-	  %%Homepage%%      [Details] Homepage
-	  %%Version%%       [Version] DisplayVersion, or PackageVersion
-	  %%Packager%%      [Team] Developer, or [Details] Publisher
-
-	  IF:Description  IF:Homepage   IF:Version  IF:MissingApp  IF:Admin
-	  IF:OpenSource   IF:Freeware   IF:Commercial  IF:Packager
-
-	Keep the template ASCII (use entities such as &amp;middot;) and keep
-	each line under 1000 characters.
-
-	This comment is a block that is always dropped (IF:Template), so it
-	isn't copied into help.html.
-
-	A generated help.html carries the marker below. The compiler only
-	rewrites help.html files that have it, or that are the old
-	PortableApps.com help template, so to keep hand edits in a package's
-	help.html, delete the marker line there.
--->
-<!--ENDIF-->
-<!--
-	Written by the PortableApps Compiler from Other\Source\HelpTemplate.html,
-	and written again each time the launcher is compiled. To keep your own
-	edits to this page, delete the marker line below.
--->
-<!-- pac-man:help-generated -->
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="generator" content="PAC-MAN PortableApps Compiler">
-<title>PortableApps Compiler Help</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Cpath d='M44 22a15 15 0 1 0 4 12' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M38 14h10v10' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23fbbf24'/%3E%3C/svg%3E">
+<title>PAC-MAN Documentation</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Cpath d='M44 22a15 15 0 1 0 4 12' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23fbbf24'/%3E%3C/svg%3E">
 <style>
-	:root {
-		--bg: #eef1f3;
-		--surface: #ffffff;
-		--surface-2: #f6f8f9;
-		--text: #1c2328;
-		--muted: #5b6770;
-		--border: #d7dde1;
-		--accent: #0f766e;
-		--accent-strong: #0b5c56;
-		--accent-soft: #e3f3f1;
-		--signal: #b45309;
-		--signal-soft: #fdf3e5;
-		--code-bg: #f1f4f6;
-		--shadow: 0 1px 2px rgba(16, 24, 32, 0.06), 0 8px 24px rgba(16, 24, 32, 0.06);
-	}
-	@media (prefers-color-scheme: dark) {
-		:root {
-			--bg: #0f1417;
-			--surface: #161d21;
-			--surface-2: #1b2328;
-			--text: #e3e8eb;
-			--muted: #9aa6ae;
-			--border: #2b353b;
-			--accent: #3cc3b4;
-			--accent-strong: #6fd8cc;
-			--accent-soft: #15302d;
-			--signal: #f0b35a;
-			--signal-soft: #2d2416;
-			--code-bg: #1f282e;
-			--shadow: none;
-		}
-	}
-
-	* { box-sizing: border-box; }
-	html { -webkit-text-size-adjust: 100%; }
-	body {
-		margin: 0;
-		padding: 32px 16px 48px;
-		background: var(--bg);
-		color: var(--text);
-		font: 15px/1.6 "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
-	}
-	.page {
-		max-width: 820px;
-		margin: 0 auto;
-		background: var(--surface);
-		border: 1px solid var(--border);
-		border-radius: 14px;
-		box-shadow: var(--shadow);
-		overflow: hidden;
-	}
-
-	/* Header */
-	header {
-		padding: 28px 36px 24px;
-		border-bottom: 1px solid var(--border);
-		background: linear-gradient(180deg, var(--accent-soft), var(--surface));
-	}
-	.brand {
-		display: flex;
-		align-items: center;
-		gap: 10px;
-		margin-bottom: 18px;
-		color: var(--muted);
-		font-size: 13px;
-		letter-spacing: 0.02em;
-	}
-	.brand svg { width: 28px; height: 28px; flex: none; }
-	.brand strong { color: var(--text); letter-spacing: 0.08em; }
-	h1 {
-		margin: 0;
-		font-size: 30px;
-		line-height: 1.2;
-		font-weight: 650;
-		letter-spacing: -0.01em;
-	}
-	.version {
-		margin: 4px 0 0;
-		color: var(--muted);
-		font-size: 13px;
-	}
-	.tagline {
-		margin: 6px 0 0;
-		color: var(--muted);
-		font-size: 17px;
-	}
-
-	main { padding: 8px 36px 32px; }
-	h2 {
-		margin: 32px 0 10px;
-		font-size: 19px;
-		font-weight: 650;
-		padding-bottom: 6px;
-		border-bottom: 1px solid var(--border);
-	}
-	p, ul, ol { margin: 0 0 12px; }
-	ul, ol { padding-left: 22px; }
-	li { margin: 4px 0; }
-
-	a { color: var(--accent); font-weight: 600; text-decoration: none; }
-	a:hover { color: var(--accent-strong); text-decoration: underline; }
-	a:focus-visible, .button:focus-visible {
-		outline: 2px solid var(--accent);
-		outline-offset: 2px;
-		border-radius: 4px;
-	}
-
-	code, kbd {
-		font-family: "Cascadia Mono", Consolas, "Courier New", monospace;
-		font-size: 0.9em;
-		background: var(--code-bg);
-		border: 1px solid var(--border);
-		border-radius: 5px;
-		padding: 1px 5px;
-		overflow-wrap: anywhere;
-	}
-
-	/* The journal promise */
-	.promise {
-		display: flex;
-		gap: 16px;
-		align-items: flex-start;
-		margin: 24px 0 8px;
-		padding: 16px 18px;
-		border: 1px solid var(--border);
-		border-left: 4px solid var(--accent);
-		border-radius: 10px;
-		background: var(--surface-2);
-	}
-	.promise svg { width: 36px; height: 36px; flex: none; margin-top: 2px; }
-	.promise p { margin: 0; }
-	.promise strong { display: block; margin-bottom: 2px; }
-
-	/* Links */
-	.links {
-		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-		gap: 10px;
-		margin: 20px 0 4px;
-	}
-	.button {
-		display: block;
-		padding: 12px 14px;
-		border: 1px solid var(--border);
-		border-radius: 10px;
-		background: var(--surface);
-		color: var(--text);
-		font-weight: 600;
-	}
-	.button span {
-		display: block;
-		color: var(--muted);
-		font-weight: 400;
-		font-size: 13px;
-	}
-	.button:hover {
-		border-color: var(--accent);
-		color: var(--text);
-		text-decoration: none;
-	}
-
-	/* Steps */
-	.steps { counter-reset: step; list-style: none; padding: 0; }
-	.steps li {
-		position: relative;
-		padding-left: 38px;
-		margin: 10px 0;
-	}
-	.steps li::before {
-		counter-increment: step;
-		content: counter(step);
-		position: absolute;
-		left: 0;
-		top: 1px;
-		width: 26px;
-		height: 26px;
-		border-radius: 50%;
-		background: var(--accent-soft);
-		color: var(--accent);
-		font-weight: 700;
-		font-size: 13px;
-		text-align: center;
-		line-height: 26px;
-	}
-
-	.note {
-		padding: 12px 16px;
-		border-radius: 10px;
-		background: var(--signal-soft);
-		border: 1px solid var(--border);
-		border-left: 4px solid var(--signal);
-	}
-
-	table {
-		width: 100%;
-		border-collapse: collapse;
-		margin: 6px 0 14px;
-		font-size: 14px;
-	}
-	th, td {
-		text-align: left;
-		vertical-align: top;
-		padding: 8px 10px;
-		border-bottom: 1px solid var(--border);
-	}
-	th { color: var(--muted); font-weight: 600; font-size: 13px; }
-	td:first-child { width: 1%; white-space: nowrap; }
-	td:first-child code { overflow-wrap: normal; }
-
-	footer {
-		padding: 18px 36px;
-		border-top: 1px solid var(--border);
-		background: var(--surface-2);
-		color: var(--muted);
-		font-size: 13px;
-	}
-	footer p { margin: 0 0 6px; }
-	footer p:last-child { margin: 0; }
-
-	@media (max-width: 600px) {
-		body { padding: 0; }
-		.page { border-radius: 0; border-left: 0; border-right: 0; }
-		header, main, footer { padding-left: 16px; padding-right: 16px; }
-		h1 { font-size: 25px; }
-		.promise { flex-direction: column; gap: 8px; }
-		table, thead, tbody, tr, th, td { display: block; }
-		thead { display: none; }
-		td { border: 0; padding: 2px 0; }
-		td:first-child { width: auto; white-space: normal; }
-		td:first-child code { overflow-wrap: anywhere; }
-		tr { padding: 8px 0; border-bottom: 1px solid var(--border); }
-	}
-
-	@media print {
-		body { background: #fff; padding: 0; color: #000; }
-		.page { border: 0; box-shadow: none; max-width: none; }
-		header { background: none; }
-		.links { display: none; }
-		a { color: #000; font-weight: 600; }
-		main a[href^="http"]::after { content: " (" attr(href) ")"; font-weight: 400; font-size: 0.85em; }
-	}
+:root{--bg:#eef1f3;--surface:#fff;--surface-2:#f6f8f9;--text:#1c2328;--muted:#5b6770;--border:#d7dde1;--accent:#0f766e;--accent-strong:#0b5c56;--accent-soft:#e3f3f1;--signal:#b45309;--signal-soft:#fdf3e5;--code-bg:#f1f4f6}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1417;--surface:#161d21;--surface-2:#1b2328;--text:#e3e8eb;--muted:#9aa6ae;--border:#2b353b;--accent:#3cc3b4;--accent-strong:#6fd8cc;--accent-soft:#15302d;--signal:#f0b35a;--signal-soft:#2d2416;--code-bg:#1f282e}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+.layout{display:grid;grid-template-columns:260px 1fr;min-height:100vh}
+aside{position:sticky;top:0;height:100vh;overflow-y:auto;padding:20px 16px;background:var(--surface);border-right:1px solid var(--border)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.06em;margin-bottom:14px}
+.brand svg{width:30px;height:30px}
+.brand small{display:block;font-weight:400;letter-spacing:0;color:var(--muted);font-size:12px}
+#q{width:100%;padding:8px 10px;margin-bottom:12px;border:1px solid var(--border);border-radius:8px;background:var(--surface-2);color:var(--text);font:inherit}
+nav a{display:block;padding:5px 10px;border-radius:6px;color:var(--muted);text-decoration:none;font-size:14px;font-weight:500}
+nav a:hover{background:var(--surface-2);color:var(--text)}
+nav a.active{background:var(--accent-soft);color:var(--accent)}
+nav .grp{margin:14px 10px 4px;font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+main{max-width:860px;width:100%;padding:36px 40px 60px;margin:0 auto}
+.hero{padding:26px 28px;border:1px solid var(--border);border-radius:14px;background:linear-gradient(180deg,var(--accent-soft),var(--surface));margin-bottom:8px}
+.hero h1{margin:0;font-size:32px;letter-spacing:-.01em}
+.hero p{margin:6px 0 0;color:var(--muted);font-size:17px}
+section{padding-top:8px}
+h2{margin:34px 0 10px;font-size:22px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+h3{margin:22px 0 6px;font-size:16px}
+p,ul,ol{margin:0 0 12px}ul,ol{padding-left:22px}li{margin:3px 0}
+a{color:var(--accent);font-weight:600;text-decoration:none}a:hover{text-decoration:underline;color:var(--accent-strong)}
+code{font-family:"Cascadia Mono",Consolas,monospace;font-size:.9em;background:var(--code-bg);border:1px solid var(--border);border-radius:5px;padding:1px 5px;overflow-wrap:anywhere}
+pre{position:relative;margin:0 0 14px;padding:14px 16px;overflow-x:auto;background:var(--code-bg);border:1px solid var(--border);border-radius:10px;font-size:13px;line-height:1.5}
+pre code{background:none;border:0;padding:0}
+.copy{position:absolute;top:6px;right:6px;padding:2px 8px;font-size:12px;border:1px solid var(--border);border-radius:6px;background:var(--surface);color:var(--muted);cursor:pointer}
+.note{padding:12px 16px;margin:0 0 14px;border-radius:10px;background:var(--signal-soft);border:1px solid var(--border);border-left:4px solid var(--signal)}
+.tip{padding:12px 16px;margin:0 0 14px;border-radius:10px;background:var(--accent-soft);border:1px solid var(--border);border-left:4px solid var(--accent)}
+.tablewrap{overflow-x:auto;margin:0 0 14px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--border)}
+th{color:var(--muted);font-size:13px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:14px 0}
+.card{padding:14px;border:1px solid var(--border);border-radius:10px;background:var(--surface)}
+.card b{display:block;margin-bottom:2px}.card span{color:var(--muted);font-size:13px}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+.menu{display:none}
+@media (max-width:860px){.layout{grid-template-columns:1fr}aside{position:fixed;z-index:5;width:270px;transform:translateX(-100%);transition:transform .2s}aside.open{transform:none}.menu{display:block;position:fixed;z-index:6;top:10px;right:10px;padding:6px 12px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text);font:inherit}main{padding:60px 16px 40px}}
+@media print{aside,.menu,.copy{display:none}.layout{display:block}body{background:#fff;color:#000}}
 </style>
 </head>
-
 <body>
-<div class="page">
-
-<header>
-	<div class="brand">
-		<svg viewBox="0 0 64 64" aria-hidden="true">
-			<rect width="64" height="64" rx="14" fill="#0f766e"/>
-			<path d="M44 22a15 15 0 1 0 4 12" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
-			<path d="M38 14h10v10" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-			<circle cx="32" cy="32" r="5" fill="#fbbf24"/>
-		</svg>
-		<div><strong>PAC-MAN</strong> &middot; PortableApps Compiler &amp; Management</div>
-	</div>
-	<h1>PortableApps Compiler Help</h1>
-	<p class="tagline">Port and let Portable!</p>
-	<p class="version">Version 3.0</p>
-</header>
-
+<button class="menu" id="menu" aria-label="Toggle navigation">Menu</button>
+<div class="layout">
+<aside id="side">
+<div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0f766e"/><path d="M44 22a15 15 0 1 0 4 12" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M38 14h10v10" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="32" r="5" fill="#fbbf24"/></svg><div>PAC-MAN<small>Documentation</small></div></div>
+<input id="q" type="search" placeholder="Filter sections..." aria-label="Filter sections">
+<nav id="nav">
+<div class="grp">Introduction</div>
+<a href="#overview">Overview</a><a href="#getting-started">Getting started</a><a href="#structure">Project structure</a><a href="#pac-vs-pal">PAC-MAN vs PAL</a>
+<div class="grp">Configuration</div>
+<a href="#launcher-ini">Launcher.ini</a><a href="#activate">The [Activate] section</a><a href="#appinfo">AppInfo.ini</a><a href="#dependencies">[Dependencies] flags</a><a href="#envvars">Environment variables</a>
+<div class="grp">Features</div>
+<a href="#services">Services</a><a href="#dlls">DLL and COM registration</a><a href="#registry">Registry</a><a href="#cleanup">Cleanup</a><a href="#fonts">Fonts</a><a href="#filewrite">FileWrite</a><a href="#misc">Other features</a>
+<div class="grp">Advanced</div>
+<a href="#segments">Segments</a><a href="#custom-nsh">custom.nsh</a><a href="#signing">Code signing</a>
+<div class="grp">Help</div>
+<a href="#troubleshooting">Troubleshooting</a><a href="#resources">Resources</a>
+</nav>
+</aside>
 <main>
-	<p><a href="https://github.com/daemondevin/pac-man">PAC-MAN</a> (PortableApps 
-    Compiler & Management) is a launcher framework built on top of the 
-    PortableApps.com Launcher (PAL). It's aimed at the apps PAL deliberately 
-    doesn't target: programs that need services, drivers, DLL registration, 
-    file associations, firewall rules and other changes to Windows. 
-	<a href="https://github.com/daemondevin/pac-man">Learn more at the GitHub Project page</a>
-	</p>
+<div class="hero">
+<h1>PAC-MAN Documentation</h1>
+<p>PortableApps Compiler &amp; Management. Port and let Portable!</p>
+</div>
 
-	<div class="promise">
-		<svg viewBox="0 0 64 64" aria-hidden="true">
-			<circle cx="32" cy="32" r="30" style="fill: var(--accent-soft)"/>
-			<path d="M42 24a13 13 0 1 0 3.5 10.5" style="fill: none; stroke: var(--accent)" stroke-width="5" stroke-linecap="round"/>
-			<path d="M37 17h8.5v8.5" style="fill: none; stroke: var(--accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-		</svg>
-		<p>Its core promise is that every change can be undone. Before a launcher 
-        changes anything on the computer, it records how to undo it in a journal. 
-        When the app closes, the journal puts everything back. After a crash, a 
-        power cut or a pulled USB drive, the next launch finds the journal and 
-        finishes the job.</p>
-	</div>
+<section id="overview">
+<h2>Overview</h2>
+<p>PAC-MAN is a launcher framework written in NSIS by daemon.devin, built on top of the PortableApps.com Launcher (PAL). It targets the programs PAL deliberately leaves alone: apps that need services, drivers, DLL registration, file associations, firewall rules and other changes to Windows.</p>
+<div class="tip"><strong>The core promise:</strong> every change can be undone. Before the launcher changes anything on the computer it records how to undo it in a journal. When the app closes the journal puts everything back. After a crash, a power cut or a pulled USB drive, the next launch finds the journal and finishes the job.</div>
+<div class="cards">
+<div class="card"><b>Crash resilient</b><span>Deterministic segments with a journal that survives unclean exits.</span></div>
+<div class="card"><b>Modular</b><span>Unused segments are not compiled, so they add no overhead.</span></div>
+<div class="card"><b>PAF compatible</b><span>Compiled launchers follow the PortableApps.com Format at runtime.</span></div>
+</div>
+<div class="note">PAC-MAN is an independent project. It is not made or endorsed by PortableApps.com, and it is not the same tool as PAL.</div>
+</section>
 
-	<nav class="links" aria-label="Links">
-		<a class="button" href="https://github.com/daemondevin/pac-man">PAC-MAN<span>The launcher on GitHub</span></a>
-		<a class="button" href="https://github.com/daemondevin/pac-man/wiki">Wiki<span>Guides and reference</span></a>
-		<a class="button" href="https://github.com/daemondevin/pac-man/discussions">Discussions<span>Ask questions, share launchers</span></a>
-	</nav>
+<section id="getting-started">
+<h2>Getting started</h2>
+<ol>
+<li>Run <code>PortableAppsCompiler.exe</code>. Nothing needs to be installed.</li>
+<li>Optionally place the folder inside the PortableApps.com Platform's <code>PortableApps</code> folder. The Platform is not required.</li>
+<li>Create your package folders (<code>App</code>, <code>Data</code>, <code>Other\Source</code>) and write <code>appinfo.ini</code> and <code>Launcher.ini</code>.</li>
+<li>Enable only the features you need in <code>[Activate]</code> and <code>[Dependencies]</code>.</li>
+<li>Compile. The compiler writes the launcher and a <code>help.html</code> for the package.</li>
+</ol>
+</section>
 
-	<h2>Getting started</h2>
-	<ol class="steps">
-		<li>Start <code>PortableAppsCompiler.exe</code>, in the same folder as this page. You
-		don't need to install anything.</li>
-		<li>To use it from the
-		<a href="https://portableapps.com/download">PortableApps.com Platform</a>,
-		put this folder in the Platform's <code>PortableApps</code> folder. The
-		Platform is optional.</li>
-		<li>Use it to make your own portable applications!</li>
-	</ol>
+<section id="structure">
+<h2>Project structure</h2>
+<pre><code>AppPortable/
+  App/
+    AppInfo/
+      appinfo.ini          metadata, [Team], [Dependencies]
+  Data/
+    settings.ini           user and launcher settings
+    Fonts/                 fonts installed at runtime (FontsFolder=true)
+  Other/
+    Source/
+      Launcher.ini         main launcher behavior (most important file)
+      custom.nsh           hook for your own NSIS code
+      LauncherCompiler.nsi compiler entry point
+      Segments.nsh         segment loader
+      Segments/            feature segments (30+ .nsh files)
+      Contrib/
+        bin/signtool/      signtool.exe for code signing
+        certificates/      certificate file: Developer.ext</code></pre>
+</section>
 
-	<h2>PortableApps.com Platform help</h2>
-	<p>This package uses the PortableApps.com Format, so the Platform's guides
-	apply to it too:</p>
-	<ul>
-		<li><a href="https://portableapps.com/support/portable_app#downloading">Downloading a portable app</a></li>
-		<li><a href="https://portableapps.com/support/portable_app#installing">Installing a portable app</a></li>
-		<li><a href="https://portableapps.com/support/portable_app#using">Using a portable app</a></li>
-		<li><a href="https://portableapps.com/support/portable_app#upgrading">Upgrading a portable app</a></li>
-	</ul>
+<section id="pac-vs-pal">
+<h2>PAC-MAN vs PAL</h2>
+<p>Both are NSIS based and both produce PortableApps.com Format packages, but they have different goals. PAL targets simple, well-behaved apps. PAC-MAN works like a reversible installer for complex, legacy and modern Windows apps.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Feature</th><th>PAL</th><th>PAC-MAN</th></tr></thead>
+<tbody>
+<tr><td>Launch, registry and file backup, env vars, associations, Java, language, splash</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Windows services</td><td>No</td><td>Yes, <code>[Service*]</code></td></tr>
+<tr><td>Task Scheduler cleanup</td><td>No</td><td>Yes, <code>[TaskCleanup]</code></td></tr>
+<tr><td>DLL and COM registration</td><td>No</td><td>Yes, <code>[RegisterDLL*]</code></td></tr>
+<tr><td>Drivers (INF)</td><td>No</td><td>Yes</td></tr>
+<tr><td>Fonts, firewall rules</td><td>No</td><td>Yes</td></tr>
+<tr><td>Registry key copying and redirection</td><td>No</td><td>Yes</td></tr>
+<tr><td>Symlinks, junctions, hardlinks</td><td>No</td><td>Yes, <code>Junctions=true</code></td></tr>
+<tr><td>Ghostscript, XML, Qt, JSON</td><td>No</td><td>Yes</td></tr>
+<tr><td>ACL control, file locking detection</td><td>No</td><td>Yes</td></tr>
+<tr><td>Code signing and <code>[Team]</code></td><td>No</td><td>Yes</td></tr>
+<tr><td><code>[FileWrite*]</code> <code>Type=Replace</code></td><td>No</td><td>Yes</td></tr>
+</tbody></table></div>
+<div class="note"><strong>Compiler note:</strong> compile PAC-MAN launchers with <code>PortableAppsCompiler.exe</code>, not PAL's generator. PAL's compiler will error on or ignore sections such as <code>[Service*]</code>.</div>
+<p>Use PAL when the app is simple or you are contributing to an official PortableApps.com project. Use PAC-MAN when the app installs services, needs DLL registration or drivers, needs deep registry handling, fonts, firewall rules, symlinks, 32/64-bit redirection, or integrated code signing.</p>
+</section>
 
-	<h2>Licenses</h2>
-	<p>PAC-MAN is open source, and its code is on <a href="https://github.com/daemondevin/pac-man">GitHub</a>.</p>
-</main>
+<section id="launcher-ini">
+<h2>Launcher.ini</h2>
+<p>Located at <code>Other\Source\Launcher.ini</code>, this file controls runtime behavior. It extends the PAL format with extra sections and keys. Keep these rules in mind:</p>
+<ul>
+<li>Sections for features that are not switched on in <code>[Activate]</code> are ignored.</li>
+<li>Every path value supports environment variable substitution.</li>
+<li>Numbered keys (<code>1=</code>, <code>2=</code>) must be contiguous and start at 1.</li>
+<li>Omit unused sections instead of leaving them empty.</li>
+</ul>
+<h3>[Launch]</h3>
+<pre><code>[Launch]
+ProgramExecutable=App\program.exe
+ProgramExecutable64=App\program64.exe
+ProgramArguments=--arg1 --arg2
+WorkingDirectory=%PAL:AppDir%
+DirectoryMoveOK=yes
+SupportsUNC=yes
+MinOS=XP
+MaxOS=10
+ForceRunAsAdmin=true
+WaitForProgram=true
+WaitForOtherInstances=true
+CloseEXE=OtherProcess.exe
+HideCommandLineWindow=true
+RefreshShellIcons=true
+SendEnvVars=true</code></pre>
+<p><code>ProgramExecutable64</code> is used automatically on 64-bit Windows when present. <code>DirectoryMoveOK</code> and <code>SupportsUNC</code> accept <code>yes</code>, <code>no</code> or <code>warn</code>. <code>[Launch]RunBefore</code> and <code>RunAfter</code> run commands around the app.</p>
+<h3>[Environment]</h3>
+<pre><code>[Environment]
+PATH=%PATH%;%PAL:CommonFiles%\AndroidSDK
+JAVA_HOME=%PAL:CommonFiles%\Java64
+MY_APP_HOME=%PAL:AppDir%</code></pre>
+<h3>[LastRunEnvironment]</h3>
+<p>Stores values from the last run so the launcher can detect a changed machine or drive letter.</p>
+<pre><code>[LastRunEnvironment]
+Drive=%PAL:Drive%
+ComputerName=%COMPUTERNAME%</code></pre>
+<p>Other sections: <code>[Language]</code> (<code>Default=English</code>), <code>[LiveMode]</code>, <code>[FileSystemRedirection]</code> and <code>[Qt]</code> (<code>Plugins=%PAL:AppDir%\plugins</code>).</p>
+</section>
+
+<section id="activate">
+<h2>The [Activate] section</h2>
+<p>Feature switches. Include only the keys you use. Leaving unused keys in wastes compile time and can cause false-positive behavior.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Key</th><th>Enables</th></tr></thead>
+<tbody>
+<tr><td><code>Registry</code></td><td>Registry backup and restore sections</td></tr>
+<tr><td><code>RegRedirection</code></td><td>Registry redirection for 32/64-bit (WoW64)</td></tr>
+<tr><td><code>RegCopyKeys</code></td><td><code>[RegistryCopyKeys]</code> copying to a safe hive</td></tr>
+<tr><td><code>Redirection</code></td><td>Filesystem redirection</td></tr>
+<tr><td><code>ForceRedirection</code></td><td>Forces the redirection check via <code>$Bit</code></td></tr>
+<tr><td><code>ExecAsUser</code></td><td>Runs the app as a normal user while the launcher is elevated</td></tr>
+<tr><td><code>Services</code></td><td><code>[Service*]</code> sections</td></tr>
+<tr><td><code>RegDLLs</code></td><td><code>[RegisterDLL*]</code> sections</td></tr>
+<tr><td><code>Tasks</code></td><td><code>[TaskCleanup]</code></td></tr>
+<tr><td><code>Java</code>, <code>JDK</code></td><td>Java Runtime or Development Kit support</td></tr>
+<tr><td><code>XML</code></td><td>XML config manipulation</td></tr>
+<tr><td><code>Ghostscript</code></td><td>Ghostscript Portable integration</td></tr>
+<tr><td><code>FontsFolder</code></td><td>Installs fonts from <code>Data\Fonts</code></td></tr>
+<tr><td><code>FileCleanup</code></td><td><code>[FilesCleanup]</code></td></tr>
+<tr><td><code>DirectoryCleanup</code></td><td><code>[DirectoriesCleanupIfEmpty]</code> and <code>[DirectoriesCleanupForce]</code></td></tr>
+</tbody></table></div>
+</section>
+
+<section id="appinfo">
+<h2>AppInfo.ini</h2>
+<p>PAC-MAN keeps the standard sections (<code>[Format]</code>, <code>[Details]</code>, <code>[License]</code>, <code>[Version]</code>, <code>[Control]</code>, <code>[Associations]</code>, <code>[DefaultData]</code>) and adds <code>[Team]</code> plus extra <code>[Dependencies]</code> flags.</p>
+<h3>[Team]</h3>
+<pre><code>[Team]
+Developer=daemon.devin
+Contributors=DoomStorm,Hawk
+Creator=OriginalAuthor
+CertSigning=true
+CertAlgorithm=SHA512
+CertExtension=p12
+CertTimestamp=Sectigo</code></pre>
+<ul>
+<li><code>Developer</code>: your name. It is also the certificate filename.</li>
+<li><code>Contributors</code>: comma-separated list. <code>Creator</code>: original author when you maintain someone else's package.</li>
+<li><code>CertAlgorithm</code>: <code>SHA1</code>, <code>SHA256</code>, <code>SHA384</code> or <code>SHA512</code>. <code>CertExtension</code> has no leading dot.</li>
+</ul>
+<h3>Full example</h3>
+<pre><code>[Format]
+Type=CommonFiles
+Version=3.0
+
+[Details]
+Name=MyApp Portable
+AppID=MyAppPortable
+Publisher=daemon.devin
+Homepage=https://github.com/daemondevin
+Category=Utilities
+Description=My portable application
+Language=Multilingual
+
+[License]
+Shareable=true
+OpenSource=true
+Freeware=true
+CommercialUse=true
+
+[Version]
+PackageVersion=1.2.3.0
+DisplayVersion=1.2.3
+
+[Team]
+Developer=daemon.devin
+CertSigning=true
+CertAlgorithm=SHA512
+CertExtension=p12
+CertTimestamp=Sectigo
+
+[Dependencies]
+CloseWindow=true
+CloseProcess=true
+TrimString=true</code></pre>
+</section>
+
+<section id="dependencies">
+<h2>[Dependencies] flags</h2>
+<p>Boolean flags that decide which optional NSIS includes and plugins are compiled in. All default to off. Set only what you need.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Group</th><th>Flags</th></tr></thead>
+<tbody>
+<tr><td>Runtime</td><td><code>ElevatedPrivileges</code> (UAC at startup), <code>UsesJava</code>, <code>UsesGhostscript</code>, <code>UsesDotNetVersion</code> (1.0 to 4.7, decimals like 4.6.2 allowed), <code>UseStdUtils</code></td></tr>
+<tr><td>Registry and files</td><td><code>RegistryValueWrite</code>, <code>FileLocking</code> (custom.nsh only), <code>ACLRegSupport</code>, <code>ACLDirSupport</code>, <code>Junctions</code></td></tr>
+<tr><td>File writing</td><td><code>FileWriteReplace</code>, <code>LineWrite</code></td></tr>
+<tr><td>Process control</td><td><code>CloseWindow</code> (<code>Close()</code>), <code>CloseProcess</code> (<code>CloseX()</code>), <code>RestartSleep</code> (milliseconds, for self-restarting apps)</td></tr>
+<tr><td>Drivers, firewall</td><td><code>InstallINF</code>, <code>Firewall</code></td></tr>
+<tr><td>Strings</td><td><code>TrimString</code>, <code>IncludeWordRep</code>, <code>GetBetween</code></td></tr>
+<tr><td>Path helpers</td><td><code>RMEmptyDir</code>, <code>LocalLow</code>, <code>PublicDoc</code></td></tr>
+<tr><td>Utilities</td><td><code>CompareVersions</code>, <code>ConfigFunctions</code>, <code>WinMessages</code>, <code>JSONSupport</code> (nsJSON), <code>Include64</code></td></tr>
+</tbody></table></div>
+</section>
+
+<section id="envvars">
+<h2>Environment variables</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>Variable</th><th>Points to</th></tr></thead>
+<tbody>
+<tr><td><code>%PAL:AppDir%</code></td><td>The <code>App</code> directory</td></tr>
+<tr><td><code>%PAL:DataDir%</code></td><td>The <code>Data</code> directory</td></tr>
+<tr><td><code>%PAL:Drive%</code></td><td>Drive root of the portable device</td></tr>
+<tr><td><code>%PAL:PackageDir%</code></td><td>Root of the portable package</td></tr>
+<tr><td><code>%PAL:CommonFiles%</code></td><td><code>..\PortableApps\CommonFiles</code> when present (PAC-MAN addition)</td></tr>
+<tr><td><code>%PROGRAMDATA%</code></td><td>System ProgramData (PAC-MAN addition)</td></tr>
+<tr><td><code>%ALLUSERSAPPDATA%</code></td><td>Alias of the above for backwards compatibility</td></tr>
+</tbody></table></div>
+<p>Standard Windows variables such as <code>%APPDATA%</code>, <code>%TEMP%</code> and <code>%COMPUTERNAME%</code> work too.</p>
+</section>
+
+<section id="services">
+<h2>Services</h2>
+<p>Requires <code>Services=true</code>. The launcher installs each service before launch, starts it unless <code>Start=disabled</code>, then stops and removes it on exit. With <code>IfExists=replace</code> the original service is saved and restored.</p>
+<pre><code>[Activate]
+Services=true
+
+[Service1]
+Name=MyServiceName
+Path=%PAL:AppDir%\bin\service.exe
+Type=own
+Start=demand
+Depend=
+IfExists=replace</code></pre>
+<div class="tablewrap"><table>
+<thead><tr><th>Key</th><th>Values</th></tr></thead>
+<tbody>
+<tr><td><code>Name</code></td><td>Service name registered with the service control manager</td></tr>
+<tr><td><code>Path</code></td><td>Service executable, env vars allowed</td></tr>
+<tr><td><code>Type</code></td><td><code>own</code> <code>share</code> <code>interact</code> <code>kernel</code> <code>filesys</code> <code>rec</code></td></tr>
+<tr><td><code>Start</code></td><td><code>boot</code> <code>system</code> <code>auto</code> <code>demand</code> <code>disabled</code> <code>delayed-auto</code></td></tr>
+<tr><td><code>Depend</code></td><td>Dependencies separated by <code>/</code>, empty for none</td></tr>
+<tr><td><code>IfExists</code></td><td><code>skip</code> or <code>replace</code></td></tr>
+</tbody></table></div>
+<div class="note">Always set <code>IfExists</code>. Omitting it can cause install failures on machines where the service already exists. Number services from 1 (<code>[Service1]</code>, <code>[Service2]</code>, ...).</div>
+</section>
+
+<section id="dlls">
+<h2>DLL and COM registration</h2>
+<p>Requires <code>RegDLLs=true</code>. DLL, OCX and CPL files are registered with <code>regsvr32</code> before launch and unregistered on exit.</p>
+<pre><code>[RegisterDLL1]
+ProgID=MyApp.ActiveXControl
+File=%PAL:AppDir%\control.ocx
+
+[RegisterDLL2]
+ProgID=AnotherComponent
+File=%PAL:DataDir%\dynlib.dll</code></pre>
+</section>
+
+<section id="registry">
+<h2>Registry</h2>
+<p><code>Registry=true</code> backs up registry keys before launch and restores them on exit. Related sections: <code>[RegistryKeys]</code> (full key trees), <code>[RegistryValueWrite]</code> (needs <code>RegistryValueWrite=true</code> in <code>[Dependencies]</code>) and <code>[RegistryValueBackupDelete]</code>. Leftovers are removed on exit.</p>
+<h3>Copying fragile keys</h3>
+<p>With <code>RegCopyKeys=true</code>, listed keys are copied to <code>HKCU\Software\PortableApps.com</code> before launch and restored after exit. This is safer than a full backup for fragile or collision-prone keys.</p>
+<pre><code>[Activate]
+RegCopyKeys=true
+
+[RegistryCopyKeys]
+1=HKCU\Software\MyApp\SensitiveKey
+2=HKLM\SOFTWARE\MyApp\AnotherKey</code></pre>
+<p>Use backslashes as separators. Key case does not matter. <code>RegRedirection=true</code> handles 32/64-bit redirection and <code>ACLRegSupport</code> allows access control on keys.</p>
+</section>
+
+<section id="cleanup">
+<h2>Cleanup</h2>
+<pre><code>[Activate]
+FileCleanup=true
+DirectoryCleanup=true
+
+[FilesCleanup]
+1=%PAL:DataDir%\upgrade.tmp
+2=%APPDATA%\MyApp\junk.log
+
+[DirectoriesCleanupIfEmpty]
+1=%PAL:DataDir%\cache
+
+[DirectoriesCleanupForce]
+1=%TEMP%\MyAppTemp
+
+[TaskCleanup]
+1=MyApp Daily Check</code></pre>
+<p><code>[DirectoriesCleanupForce]</code> deletes regardless of contents, so use it with care. <code>[TaskCleanup]</code> needs <code>Tasks=true</code> and removes scheduled tasks the app created.</p>
+</section>
+
+<section id="fonts">
+<h2>Fonts</h2>
+<p>Set <code>FontsFolder=true</code> and drop fonts into <code>Data\Fonts</code>. They are installed into the session at launch and removed on exit. More fonts means longer load and unload times.</p>
+<p>Supported: <code>.fon .fnt .ttf .ttc .fot .otf .mmm .pfb .pfm</code></p>
+</section>
+
+<section id="filewrite">
+<h2>FileWrite</h2>
+<p>Writes values into config files before launch and can restore them on exit.</p>
+<pre><code>[FileWrite1]
+Type=INI
+File=%PAL:DataDir%\app.ini
+Section=Paths
+Key=DataDir
+Value=%PAL:DataDir%
+
+[FileWrite2]
+Type=Replace
+File=%PAL:DataDir%\config.cfg
+Find=C:\Users\Default\AppData
+Replace=%APPDATA%</code></pre>
+<p><code>Type=Replace</code> requires <code>FileWriteReplace=true</code> in <code>[Dependencies]</code>.</p>
+</section>
+
+<section id="misc">
+<h2>Other features</h2>
+<ul>
+<li><strong>Drivers:</strong> installed and removed through INF files (<code>InstallINF=true</code>).</li>
+<li><strong>Firewall:</strong> rules added before launch and removed on exit (<code>Firewall=true</code>).</li>
+<li><strong>Symlinks:</strong> symlinks, junctions and hardlinks (<code>Junctions=true</code>).</li>
+<li><strong>Java and JDK:</strong> set <code>JAVA_HOME</code> and <code>PATH</code> from <code>jPortable</code> or <code>jdkPortable</code> in CommonFiles.</li>
+<li><strong>Ghostscript:</strong> configures <code>GS_LIB</code> and related variables.</li>
+<li><strong>XML and JSON:</strong> config file manipulation, JSON through the nsJSON plugin.</li>
+<li><strong>Qt:</strong> platform plugin paths and environment.</li>
+<li><strong>.NET:</strong> <code>UsesDotNetVersion</code> shows an error and exits when the requirement is not met.</li>
+<li><strong>ExecAsUser:</strong> elevated launcher, normal-user app.</li>
+<li><strong>Drive letter changes:</strong> detected between sessions and paths updated.</li>
+</ul>
+</section>
+
+<section id="segments">
+<h2>Segments</h2>
+<p>Each feature lives in a <code>.nsh</code> file under <code>Other\Source\Segments</code>. <code>Segments.nsh</code> includes <code>Core.nsh</code> always and loads the others from compile-time defines set by <code>[Activate]</code> and <code>[Dependencies]</code>.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Group</th><th>Segments</th></tr></thead>
+<tbody>
+<tr><td>Always included</td><td><code>Core</code>, <code>Variables</code> (defines <code>$Bit</code>), <code>Settings</code> (reads <code>Data\settings.ini</code>), <code>OperatingSystem</code> (sets <code>$WinVer</code>)</td></tr>
+<tr><td>Registry</td><td><code>Registry</code>, <code>RegistryCopyKeys</code>, <code>RegistryKeys</code>, <code>RegistryValueWrite</code>, <code>RegistryValueBackupDelete</code>, <code>RegistryCleanup</code></td></tr>
+<tr><td>System integration</td><td><code>Services</code>, <code>Drivers</code>, <code>TaskScheduler</code>, <code>RegisterDLL</code>, <code>Fonts</code>, <code>Firewall</code>, <code>Associations</code>, <code>Symlinks</code></td></tr>
+<tr><td>Runtimes</td><td><code>Java</code>, <code>Ghostscript</code>, <code>XML</code>, <code>Qt</code>, <code>DotNet</code></td></tr>
+<tr><td>Execution</td><td><code>ExecString</code>, <code>RunBeforeAfter</code>, <code>RunLocally</code>, <code>RunAsAdmin</code>, <code>InstanceManagement</code>, <code>WorkingDirectory</code>, <code>DriveLetter</code>, <code>PathChecks</code>, <code>Environment</code>, <code>LastRunEnvironment</code>, <code>SplashScreen</code></td></tr>
+</tbody></table></div>
+<p>Setting <code>SkipWelcomePage=true</code> under <code>[LauncherCompiler]</code> in <code>settings.ini</code> bypasses the compiler's welcome screen.</p>
+</section>
+
+<section id="custom-nsh">
+<h2>custom.nsh</h2>
+<p><code>Other\Source\custom.nsh</code> is the extension point for arbitrary NSIS code. Helper functions become available when the matching <code>[Dependencies]</code> flag is set.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Function</th><th>Flag</th><th>Purpose</th></tr></thead>
+<tbody>
+<tr><td><code>Compare</code></td><td><code>CompareVersions</code></td><td>Compare version strings</td></tr>
+<tr><td><code>Write(S)</code> / <code>Read(S)</code></td><td><code>ConfigFunctions</code></td><td>Config file read and write</td></tr>
+<tr><td><code>WordRepS</code> / <code>WordRep</code></td><td><code>IncludeWordRep</code></td><td>Word replacement in strings</td></tr>
+<tr><td><code>Trim</code></td><td><code>TrimString</code></td><td>Strip surrounding whitespace</td></tr>
+<tr><td><code>Close</code></td><td><code>CloseWindow</code></td><td>Close a window by title or class</td></tr>
+<tr><td><code>CloseX</code></td><td><code>CloseProcess</code></td><td>Terminate a process by name or PID</td></tr>
+<tr><td><code>RMEmptyDir</code></td><td><code>RMEmptyDir</code></td><td>Remove a directory only if empty</td></tr>
+<tr><td><code>GetLocalAppDataLow</code></td><td><code>LocalLow</code></td><td>LocalAppData Low path</td></tr>
+<tr><td><code>GetPublicDoc</code></td><td><code>PublicDoc</code></td><td>Public Documents path</td></tr>
+<tr><td><code>nsJSON::Get</code> and friends</td><td><code>JSONSupport</code></td><td>JSON read, write, serialize</td></tr>
+<tr><td><code>${FileLocked}</code></td><td><code>FileLocking</code></td><td>File lock detection</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="signing">
+<h2>Code signing</h2>
+<p>Set <code>[Team]CertSigning=true</code> to sign the compiled launcher automatically. The compiler signs with both SHA-1 (Windows 7) and SHA-2 (Windows 8 and later).</p>
+<h3>Requirements</h3>
+<ul>
+<li>Certificate at <code>Other\Source\Contrib\certificates\&lt;Developer&gt;.&lt;CertExtension&gt;</code></li>
+<li><code>signtool.exe</code> at <code>Other\Source\Contrib\bin\signtool\signtool.exe</code></li>
+<li>For a password-protected certificate, set <code>!define PASS 'YOUR_CERT_PASSWORD'</code> in <code>LauncherCompiler.nsi</code> (around line 324).</li>
+</ul>
+<h3>Timestamp authorities</h3>
+<p>Values are case-sensitive. If <code>CertTimestamp</code> is omitted the default is Comodo.</p>
+<p><code>Sectigo</code> (wait 15 seconds between requests), <code>ACCV</code>, <code>GlobalSign</code>, <code>Symantec</code>, <code>Starfield</code>, <code>Entrust</code>, <code>SwissSign</code> (max 10 requests per day), <code>IDnomic</code>, <code>IZENPE</code>, <code>CERTUM</code>, <code>CatCert</code>, <code>Apple</code>. All support up to SHA-512.</p>
+<h3>Standalone CompilerSigner.exe</h3>
+<p>Run it from <code>Other\Source</code> so the relative signtool path resolves.</p>
+<pre><code>CompilerSigner.exe --PFX=MyCert.p12 --PASS=MyPassword --TSA=Sectigo --HASH=SHA1 --EXE=MyApp.exe
+CompilerSigner.exe --PFX=MyCert.p12 --PASS=MyPassword --TSA=Sectigo --HASH=SHA2 --EXE=MyApp.exe</code></pre>
+<div class="note">Always sign SHA-1 first, then SHA-2. For offline environments add <code>--MODE=offline</code> to skip timestamping.</div>
+<div class="tablewrap"><table>
+<thead><tr><th>Switch</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>--PFX</code></td><td>Certificate file</td></tr><tr><td><code>--PASS</code></td><td>Certificate password</td></tr><tr><td><code>--TSA</code></td><td>Timestamp authority</td></tr><tr><td><code>--HASH</code></td><td><code>SHA1</code> or <code>SHA2</code></td></tr><tr><td><code>--EXE</code></td><td>Binary to sign</td></tr><tr><td><code>--MODE</code></td><td><code>offline</code> to skip timestamping</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="troubleshooting">
+<h2>Troubleshooting</h2>
+<ol>
+<li>Did you remove <code>[Activate]</code> keys for features you do not need?</li>
+<li>Is the certificate named exactly <code>&lt;Developer&gt;.&lt;CertExtension&gt;</code> and placed in <code>Contrib\certificates</code>?</li>
+<li>For services, is <code>IfExists</code> set?</li>
+<li>For <code>RegCopyKeys</code>, are the key paths exact, using <code>\</code> separators?</li>
+<li>For fonts, are the extensions in the supported list?</li>
+<li>Do you really need <code>ForceRedirection=true</code>? Only set it when you must force the 32/64-bit check via <code>$Bit</code>.</li>
+<li>Are you on the right branch? <code>dev</code> can have unfinished or broken features.</li>
+<li>Are you compiling with PAC-MAN's compiler and not PAL's generator?</li>
+</ol>
+</section>
+
+<section id="resources">
+<h2>Resources</h2>
+<div class="cards">
+<a class="card" href="https://github.com/daemondevin/pac-man"><b>PAC-MAN on GitHub</b><span>Source, releases and README</span></a>
+<a class="card" href="https://github.com/daemondevin/pac-man/wiki"><b>Wiki</b><span>Guides and reference</span></a>
+<a class="card" href="https://github.com/daemondevin/pac-man/discussions"><b>Discussions</b><span>Ask questions, share launchers</span></a>
+<a class="card" href="https://portableapps.com/support/portable_app"><b>PortableApps.com help</b><span>Using portable apps and the Platform</span></a>
+</div>
+</section>
 
 <footer>
-	<p>Developed by daemon.devin.</p>
-	<p>PAC-MAN is built on the PortableApps.com Launcher and produces packages
-	in the PortableApps.com Format. It is a separate project, not made or
-	endorsed by PortableApps.com.</p>
+<p>Developed by daemon.devin. PAC-MAN is built on the PortableApps.com Launcher and produces packages in the PortableApps.com Format. It is a separate project, not made or endorsed by PortableApps.com.</p>
 </footer>
-
+</main>
 </div>
+<script>
+// Copy buttons for code blocks
+document.querySelectorAll('pre').forEach(function(pre){
+  var b=document.createElement('button');b.className='copy';b.textContent='Copy';
+  b.onclick=function(){
+    var t=pre.querySelector('code').innerText;
+    var done=function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1200)};
+    if(navigator.clipboard){navigator.clipboard.writeText(t).then(done,function(){})}
+  };
+  pre.appendChild(b);
+});
+// Sidebar filter
+var links=[].slice.call(document.querySelectorAll('#nav a'));
+document.getElementById('q').addEventListener('input',function(e){
+  var v=e.target.value.toLowerCase();
+  links.forEach(function(a){a.style.display=a.textContent.toLowerCase().indexOf(v)>-1?'':'none'});
+});
+// Highlight the current section
+var secs=[].slice.call(document.querySelectorAll('section[id]'));
+function spy(){
+  var y=window.scrollY+80,cur=secs[0];
+  secs.forEach(function(s){if(s.offsetTop<=y)cur=s});
+  links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+cur.id)});
+}
+window.addEventListener('scroll',spy,{passive:true});spy();
+// Mobile menu
+var side=document.getElementById('side');
+document.getElementById('menu').onclick=function(){side.classList.toggle('open')};
+links.forEach(function(a){a.addEventListener('click',function(){side.classList.remove('open')})});
+</script>
 </body>
 </html>
