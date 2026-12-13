@@ -12,7 +12,7 @@ PAC-MAN is under active development. Security fixes are provided for the latest 
 
 ## Reporting a Vulnerability
 
-Please do not report security vulnerabilities in public issues or discussions. Use GitHub's private vulnerability reporting for this repository, or email **daemon.devin@gmail.com**.
+Please do not report security vulnerabilities in public issues or discussions. Email **daemon.devin@gmail.com**.
 
 Include the affected version or commit, Windows version, a description of the impact, and steps to reproduce. Redact personal information, credentials, license keys, and other sensitive data from reports and attachments.
 
